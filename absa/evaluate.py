@@ -9,6 +9,7 @@ Test seti yalnız bütün ayarlar dondurulduktan sonra değerlendirilir (plan §
 import argparse
 import json
 import statistics
+from pathlib import Path
 from collections import Counter
 
 from . import POLARITIES, ROOT, load_config
@@ -19,10 +20,14 @@ from .metrics import (bootstrap_difference, classification_scores, exact_match_r
 from .pipeline import Pipeline
 
 PREDICTIONS = ROOT / "results" / "predictions"
-TRAINED = ("berturk", "xlmr", "mmbert")
+MAIN_TRAINED = ("berturk", "xlmr", "mmbert")
+EXTRA_TRAINED = ("modernbert",)  # ek deney, plan §12; ana sonucu değiştirmez
+TRAINED = MAIN_TRAINED + EXTRA_TRAINED
 SYSTEMS = (*TRAINED, "ytu")
-NAMES = {"berturk": "BERTurk", "xlmr": "XLM-RoBERTa", "mmbert": "mmBERT", "ytu": "YTÜ (referans)"}
+NAMES = {"berturk": "BERTurk", "xlmr": "XLM-RoBERTa", "mmbert": "mmBERT",
+         "modernbert": "ModernBERT-TR (ek)", "ytu": "YTÜ (referans)"}
 COMPARISONS = [("berturk", "xlmr"), ("berturk", "mmbert"), ("xlmr", "mmbert")]
+EXTRA_COMPARISONS = [("modernbert", "berturk"), ("modernbert", "xlmr"), ("modernbert", "mmbert")]
 
 
 def score(records, predictions, gold_asc):
@@ -41,11 +46,16 @@ def score(records, predictions, gold_asc):
 # --- Rapor (plan §7.1–7.2): yalnız kayıtlı tahmin dosyalarını okur ---------------------------
 
 def prediction_files(config, tags):
-    """{sistem: [dosya adı, ...]}; eğitilen modellerde seed başına bir dosya."""
+    """{sistem: [dosya adı, ...]}; eğitilen modellerde seed başına bir dosya.
+
+    Yalnız bütün dosyaları diskte olan sistemler döner (ek deney henüz değerlendirilmediyse yok).
+    """
     files = {model: [f"test_{model}_{tags[model + '/ate']}_{tags[model + '/asc']}_seed{seed}"
-                     for seed in config["training"]["seeds"]] for model in TRAINED}
+                     for seed in config["training"]["seeds"]]
+             for model in TRAINED if f"{model}/ate" in tags and f"{model}/asc" in tags}
     files["ytu"] = ["test_ytu"]
-    return files
+    return {system: names for system, names in files.items()
+            if all((PREDICTIONS / f"{name}.jsonl").exists() for name in names)}
 
 
 def load_run(name):
@@ -182,6 +192,190 @@ def summarize(per_run):
     return mean_sd(per_run)
 
 
+# --- Mimari (kaydedilmiş config.json ve ağırlık başlıklarından; model çalıştırmaz) ----------------
+
+def checkpoint_dir(system, task, tags, config):
+    """Eğitilen modelde seed 42 checkpoint'i; YTÜ'de sabitlenmiş Hub sürümü (önbellekten)."""
+    if config["models"][system]["trainable"]:
+        from .pipeline import run_path
+        return run_path(system, task, config["training"]["seeds"][0], tags[f"{system}/{task}"])
+    from huggingface_hub import snapshot_download
+    spec = config["models"][system][task]
+    return Path(snapshot_download(spec["repo"], revision=spec["revision"],
+                                  allow_patterns=["config.json", "tokenizer.json", "*.safetensors"]))
+
+
+def parameter_counts(folder):
+    """(encoder, head) parametre sayısı; yalnız safetensors başlığı okunur."""
+    from safetensors import safe_open
+    encoder = head = 0
+    with safe_open(str(folder / "model.safetensors"), "pt") as weights:
+        for key in weights.keys():
+            size = 1
+            for dim in weights.get_slice(key).get_shape():
+                size *= dim
+            if "pooler" in key or key.startswith(("classifier", "head.")):
+                head += size
+            else:
+                encoder += size
+    return encoder, head
+
+
+def describe_heads(c):
+    """transformers sınıflandırma head'leri (bu sürümün kaynak koduna göre)."""
+    width, labels = c["hidden_size"], len(c.get("id2label", {})) or "k"
+    if c["model_type"] == "modernbert":
+        block = f"linear({width}→{width}) + {c.get('classifier_activation', 'gelu')} + LayerNorm"
+        return (f"her token: {block} → dropout → linear({width}→3)",
+                f"{c.get('classifier_pooling', 'cls')} pooling → {block} → dropout → linear({width}→3)")
+    ate = f"her token: dropout → linear({width}→3)"
+    if c["model_type"] == "bert":
+        return ate, f"[CLS] → pooler: linear({width}→{width}) + tanh → dropout → linear({width}→3)"
+    return ate, f"<s> → dropout → linear({width}→{width}) + tanh → dropout → linear({width}→3)"
+
+
+def describe_backbone(c):
+    if c["model_type"] == "modernbert":
+        return (f"ModernBERT: pre-norm, RoPE, {c.get('local_attention')} token yerel + her "
+                f"{c.get('global_attn_every_n_layers')}. katmanda global attention, GLU FFN")
+    family = {"bert": "BERT", "xlm-roberta": "XLM-RoBERTa"}.get(c["model_type"], c["model_type"])
+    return f"{family}: post-norm, öğrenilen mutlak konum gömmesi, tam attention"
+
+
+def architecture_markdown(selection, config, level=1):
+    h = "#" * level
+    tags = selection["tags"]
+    systems = [m for m in TRAINED if f"{m}/ate" in tags and f"{m}/asc" in tags] + ["ytu"]
+    parts = [f"{h} Mimari",
+             "Her sistem **iki ayrı fine-tune edilmiş modelden** oluşur. İkisi aynı ön eğitimli "
+             "encoder'dan başlar; ağırlıkları ayrıdır ve ayrı eğitilir. Tahminde önce ATE modeli "
+             "hedefleri bulur, sonra ASC modeli her hedef için bir kez çalışır.",
+             "- **ATE (hedef bulma):** girdi sözcüklere bölünmüş yorumdur. Her token için "
+             "`O` / `B-ASP` / `I-ASP` tahmin edilir. Bir sözcüğün etiketi ilk alt-sözcüğünden okunur; "
+             "diğer alt-sözcükler ve özel tokenlar loss'a girmez (-100).",
+             "- **ASC (duygu):** girdi cümle çiftidir: (yorum, hedef metni), yani "
+             "`[CLS] yorum [SEP] hedef [SEP]` (tokenizer'ın kendi özel tokenlarıyla). Çıktı "
+             "olumsuz / nötr / olumlu'dur.",
+             f"- Ortak: en fazla {config['training']['max_length']} token, kesme yok; ağırlıklar "
+             "float32, eğitimde BF16 autocast, tahmin float32.",
+             f"{h}# Encoder gövdesi"]
+    rows, heads = [], []
+    for system in systems:
+        ate, asc = (checkpoint_dir(system, task, tags, config) for task in ("ate", "asc"))
+        c = json.loads((asc / "config.json").read_text(encoding="utf-8"))
+        tokenizer = json.loads((asc / "tokenizer.json").read_text(encoding="utf-8"))["model"]["type"]
+        encoder, ate_head = parameter_counts(ate)
+        _, asc_head = parameter_counts(asc)
+        rows.append([NAMES[system], describe_backbone(c), f"{tokenizer}, {c['vocab_size']:,}",
+                     c["num_hidden_layers"], c["hidden_size"], c["num_attention_heads"],
+                     c["intermediate_size"], f"{c['max_position_embeddings']:,}",
+                     f"{encoder / 1e6:.0f} M"])
+        ate_text, asc_text = describe_heads(c)
+        heads.append([NAMES[system], ate_text, f"{ate_head:,}", asc_text, f"{asc_head:,}",
+                      f"{(2 * encoder + ate_head + asc_head) / 1e6:.0f} M"])
+    parts.append(_table(["Model", "Mimari", "Tokenizer, sözlük", "Katman", "Gizli boyut", "Attention head",
+                         "FFN boyutu", "En uzun konum", "Encoder parametresi"], rows))
+    parts += ["Encoder parametresinin büyük kısmı sözlük gömmesidir: XLM-RoBERTa ve mmBERT'in "
+              "250 bin+ token'lık çok dilli sözlükleri bu yüzden parametreyi artırır.",
+              f"{h}# Görev head'leri",
+              _table(["Model", "ATE head", "ATE head parametresi", "ASC head", "ASC head parametresi",
+                      "Pipeline toplamı (2 model)"], heads)]
+    return "\n\n".join(parts) + "\n"
+
+
+# --- Eğitim süresi ve epoch (run.json kayıtlarından; test verisi kullanmaz) ---------------------
+
+def training_runs():
+    """runs/ altındaki bütün eğitim kayıtları (overfit kontrolleri hariç)."""
+    runs = []
+    for path in sorted((ROOT / "runs").glob("*/*/*/seed*/run.json")):
+        if path.parts[-5] == "_overfit":
+            continue
+        run = json.loads(path.read_text(encoding="utf-8"))
+        run["tag"] = path.parts[-3]
+        runs.append(run)
+    return runs
+
+
+def training_markdown(selection, config, level=1):
+    """level: başlık seviyesi (ayrı dosyada 1, report.md içinde 2)."""
+    h = "#" * level
+    runs = training_runs()
+    tags = selection["tags"]
+    models = [m for m in TRAINED if f"{m}/ate" in tags and f"{m}/asc" in tags]
+    seeds = config["training"]["seeds"]
+    final = {(r["model"], r["task"], r["seed"]): r for r in runs
+             if r["model"] in models and r["tag"] == tags[f"{r['model']}/{r['task']}"]}
+    settings = config["training"]
+    device = next((r["versions"].get("gpu") for r in runs if r.get("versions", {}).get("gpu")), None)
+    parts = [f"{h} Eğitim süresi ve epoch",
+             f"Kural: en fazla {settings['max_epochs']} epoch; her epoch sonunda dev ölçülür, dev skoru "
+             f"{settings['early_stopping_patience']} epoch üst üste iyileşmezse eğitim durur ve dev'de en iyi "
+             "epoch'un ağırlığı saklanır. Bu yüzden çalışan epoch = en iyi epoch + "
+             f"{settings['early_stopping_patience']} olur (üst sınıra ulaşılmadıysa). "
+             "Süreler tek GPU'da, sıralı koşulardan; her epoch'a dev değerlendirmesi dahildir."
+             + (f" GPU: {device}." if device else ""),
+             f"{h}# Final koşular (seçilen öğrenme oranı)",
+             "Hücre: çalışan epoch (en iyi epoch) · süre."]
+    rows = []
+    for m in models:
+        for task, label in (("ate", "Hedef bulma"), ("asc", "Duygu")):
+            cells = []
+            for seed in seeds:
+                r = final.get((m, task, seed))
+                cells.append(f"{r['epochs_run']:.0f} ({r['best_epoch']:.0f}) · {r['seconds'] / 60:.1f} dk"
+                             if r else "–")
+            rows.append([NAMES[m], label, tags[f"{m}/{task}"]] + cells)
+    parts.append(_table(["Model", "Görev", "LR"] + [f"Seed {s}" for s in seeds], rows))
+
+    parts += [f"{h}# Model başına özet"]
+    rows = []
+    for m in models:
+        done = [s for s in seeds if (m, "ate", s) in final and (m, "asc", s) in final]
+        per_seed = [(final[(m, "ate", s)]["seconds"] + final[(m, "asc", s)]["seconds"]) / 60
+                    for s in done]
+        per_epoch = [r["seconds"] / r["epochs_run"] for k, r in final.items() if k[0] == m]
+        epochs = [r["epochs_run"] for k, r in final.items() if k[0] == m]
+        everything = [r["seconds"] for r in runs if r["model"] == m]
+        rows.append([NAMES[m],
+                     f"{statistics.mean(per_seed):.1f} dk" if per_seed else "–",
+                     f"{statistics.mean(per_epoch):.0f} sn" if per_epoch else "–",
+                     f"{min(epochs):.0f}–{max(epochs):.0f}" if epochs else "–",
+                     f"{max((r['peak_vram_gib'] for k, r in final.items() if k[0] == m), default=0):.2f} GiB",
+                     len([r for r in runs if r["model"] == m]),
+                     f"{sum(everything) / 3600:.2f} sa"])
+    parts.append(_table(["Model", "Bir seed (ATE+ASC, ort.)", "Epoch başına (ort.)",
+                         "Çalışan epoch aralığı", "Tepe eğitim VRAM", "Koşu sayısı (arama dahil)",
+                         "Toplam GPU süresi"], rows))
+
+    parts += [f"{h}# Öğrenme oranı araması (seed 42, dev)",
+              "Hücre: dev skoru · çalışan epoch (en iyi epoch). Seçilen oran kalın."]
+    search = {(r["model"], r["task"], r["lr"]): r for r in runs
+              if r["seed"] == seeds[0] and r["class_weights"] == "none"}
+    rates = settings["learning_rates"]
+    rows = []
+    for m in models:
+        for task, label in (("ate", "Hedef bulma"), ("asc", "Duygu")):
+            cells = []
+            for lr in rates:
+                r = search.get((m, task, lr))
+                text = (f"{r['best_dev']:.4f} · {r['epochs_run']:.0f} ({r['best_epoch']:.0f})"
+                        if r else "–")
+                cells.append(f"**{text}**" if r and f"lr{lr:g}" == tags[f"{m}/{task}"] else text)
+            rows.append([NAMES[m], label] + cells)
+    parts.append(_table(["Model", "Görev"] + [f"LR {lr:g}" for lr in rates], rows))
+
+    main_runs = [r for r in runs if r["model"] in MAIN_TRAINED]
+    parts.append(f"Ana deney toplamı (BERTurk, XLM-RoBERTa, mmBERT; sınıf ağırlığı kararı ve LR araması "
+                 f"dahil): {len(main_runs)} koşu, {sum(r['seconds'] for r in main_runs) / 3600:.1f} saat "
+                 "GPU süresi.")
+    extra_runs = [r for r in runs if r["model"] in EXTRA_TRAINED]
+    if extra_runs:
+        parts.append(f"Ek deney (ModernBERT-TR): {len(extra_runs)} koşu, "
+                     f"{sum(r['seconds'] for r in extra_runs) / 3600:.1f} saat GPU süresi.")
+    return "\n\n".join(parts) + "\n"
+
+
 def report():
     config = load_config()
     selection = json.loads((ROOT / "results" / "selection.json").read_text(encoding="utf-8"))
@@ -209,20 +403,29 @@ def report():
 
     settings = config["evaluation"]
     gold = gold_of(records)
-    preds = {m: [pred_of(records, run) for run in runs[m]] for m in TRAINED}
-    result["bootstrap"] = {
-        f"{a}-{b}": bootstrap_difference(gold, preds[a], preds[b],
-                                         samples=settings["bootstrap_samples"],
-                                         alpha=0.05 / len(COMPARISONS),
-                                         seed=settings["bootstrap_seed"])
-        for a, b in COMPARISONS}
+    preds = {m: [pred_of(records, run) for run in runs[m]] for m in TRAINED if m in runs}
+
+    def compare_all(pairs):
+        """Bonferroni her kıyas ailesi içinde (3 kıyas → %98,3 aralık)."""
+        return {f"{a}-{b}": bootstrap_difference(gold, preds[a], preds[b],
+                                                 samples=settings["bootstrap_samples"],
+                                                 alpha=0.05 / len(pairs),
+                                                 seed=settings["bootstrap_seed"])
+                for a, b in pairs}
+    result["bootstrap"] = compare_all(COMPARISONS)
+    extra = [(a, b) for a, b in EXTRA_COMPARISONS if a in preds and b in preds]
+    result["bootstrap_extra"] = compare_all(extra) if extra else {}
 
     out = ROOT / "results"
     cost = out / "benchmark.json"  # python -m absa.benchmark çıktısı (GPU gerekir)
     result["benchmark"] = json.loads(cost.read_text(encoding="utf-8")) if cost.exists() else None
     (out / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=2),
                                      encoding="utf-8")
-    (out / "report.md").write_text(report_markdown(result), encoding="utf-8")
+    (out / "training.md").write_text(training_markdown(selection, config), encoding="utf-8")
+    (out / "architecture.md").write_text(architecture_markdown(selection, config), encoding="utf-8")
+    (out / "report.md").write_text(
+        report_markdown(result) + "\n" + architecture_markdown(selection, config, level=2)
+        + "\n" + training_markdown(selection, config, level=2), encoding="utf-8")
     from .figures import draw_all
     draw_all(result, out / "figures")
     print((out / "report.md").read_text(encoding="utf-8"))
@@ -242,7 +445,8 @@ def _table(header, rows):
 
 def report_markdown(result):
     main, sub, errors = result["main"], result["subgroups"], result["errors"]
-    order = sorted(TRAINED, key=lambda m: -main[m]["e2e_f1"]["mean"]) + ["ytu"]
+    order = (sorted(MAIN_TRAINED, key=lambda m: -main[m]["e2e_f1"]["mean"])
+             + [m for m in EXTRA_TRAINED if m in main] + ["ytu"])
     parts = [f"# Test sonuçları ({result['test_sentences']} cümle)",
              "Eğitilen modellerde 3 seed ortalaması ± örneklem SD. YTÜ hazır modeldir (tek koşu, "
              "ek veriyle eğitilmiş); sıralamaya girmez. Gold etiketler LLM kaynaklıdır.",
@@ -264,6 +468,16 @@ def report_markdown(result):
                       ("üstün: " + NAMES[a if v["difference"] > 0 else b]) if v["significant"]
                       else "belirgin fark yok"]
                      for (a, b), v in zip(COMPARISONS, result["bootstrap"].values())])]
+    if result.get("bootstrap_extra"):
+        parts += ["## Ek deney (plan §12): ModernBERT-TR, yalnız ABSA-TR ile aynı protokol",
+                  "Ana kıyas ve sonuç değişmez. Aynı bootstrap, ayrı Bonferroni ailesi (%98,3).",
+                  _table(["Kıyas", "Fark", "%98,3 aralık", "Karar"],
+                         [[f"{NAMES[a]} − {NAMES[b]}", f"{v['difference']:+.4f}",
+                           f"[{v['low']:+.4f}, {v['high']:+.4f}]",
+                           ("üstün: " + NAMES[a if v["difference"] > 0 else b]) if v["significant"]
+                           else "belirgin fark yok"]
+                          for name, v in result["bootstrap_extra"].items()
+                          for a, b in [name.split("-")]])]
 
     first = next(iter(sub.values()))
     group_rows = [("Tek hedef", "single"), ("Çoklu aynı", "multi_same"),
@@ -305,7 +519,7 @@ def report_markdown(result):
     cost = result.get("benchmark")
     if cost:
         rows = []
-        for m in order:
+        for m in [m for m in order if m in cost["systems"]]:
             row = cost["systems"][m]
             train = row.get("training")
             rows.append([NAMES[m], f"{sum(row['parameters_m'].values()):.0f}",

@@ -17,7 +17,7 @@ from .pipeline import Pipeline, run_path
 
 SENTENCES = 200
 WARMUP = 20
-SYSTEMS = ("berturk", "xlmr", "mmbert", "ytu")
+SYSTEMS = ("berturk", "xlmr", "mmbert", "modernbert", "ytu")
 
 
 def measure(pipeline, records):
@@ -56,6 +56,8 @@ def main():
     result = {"device": torch.cuda.get_device_name(), "torch": torch.__version__,
               "sentences": SENTENCES, "warmup": WARMUP, "systems": {}}
     for system in SYSTEMS:
+        if config["models"][system]["trainable"] and f"{system}/ate" not in tags:
+            continue
         trainable = config["models"][system]["trainable"]
         system_tags = ({"ate": tags[f"{system}/ate"], "asc": tags[f"{system}/asc"]}
                        if trainable else None)

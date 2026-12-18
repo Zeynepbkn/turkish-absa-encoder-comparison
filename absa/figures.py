@@ -5,8 +5,12 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
-COLORS = {"berturk": "#257de0", "xlmr": "#f47230", "mmbert": "#00b894", "ytu": "#f2a600"}
-NAMES = {"berturk": "BERTurk", "xlmr": "XLM-RoBERTa", "mmbert": "mmBERT", "ytu": "YTÜ (referans)"}
+# Kategorik sıra sabit (renk modele bağlı, sıraya değil); ModernBERT-TR 5. slot
+COLORS = {"berturk": "#257de0", "xlmr": "#f47230", "mmbert": "#00b894", "ytu": "#f2a600",
+          "modernbert": "#ee7fac"}
+NAMES = {"berturk": "BERTurk", "xlmr": "XLM-RoBERTa", "mmbert": "mmBERT", "ytu": "YTÜ (referans)",
+         "modernbert": "ModernBERT-TR (ek)"}
+ORDER = ["berturk", "xlmr", "mmbert", "ytu", "modernbert"]
 TEXT, MUTED, GRID = "#191919", "#666666", "#e5e5e5"
 POLARITY_NAMES = ["Olumsuz", "Nötr", "Olumlu"]
 
@@ -21,7 +25,7 @@ def _style(ax):
 
 def grouped_bars(path, title, groups, systems, values, errors):
     """values[system][i]: i. grup; errors aynı biçimde (None = SD yok)."""
-    fig, ax = plt.subplots(figsize=(9, 4.2), dpi=150)
+    fig, ax = plt.subplots(figsize=(9 if len(systems) <= 4 else 10.5, 4.2), dpi=150)
     width = 0.8 / len(systems)
     x = np.arange(len(groups))
     for k, system in enumerate(systems):
@@ -44,7 +48,7 @@ def grouped_bars(path, title, groups, systems, values, errors):
 
 
 def bootstrap_plot(path, bootstrap):
-    fig, ax = plt.subplots(figsize=(7, 2.6), dpi=150)
+    fig, ax = plt.subplots(figsize=(7, 0.6 + 0.65 * len(bootstrap)), dpi=150)
     labels = []
     for i, (name, v) in enumerate(bootstrap.items()):
         a, b = name.split("-")
@@ -91,8 +95,8 @@ def confusion_plot(path, matrices, systems):
 
 def draw_all(result, folder):
     folder.mkdir(parents=True, exist_ok=True)
-    systems = ["berturk", "xlmr", "mmbert", "ytu"]
     main = result["main"]
+    systems = [s for s in ORDER if s in main]
     metrics = [("e2e_f1", "Uçtan uca F1"), ("ate_f1", "ATE F1"), ("asc_macro_f1", "ASC macro-F1")]
     grouped_bars(folder / "main_scores.png", "Test sonuçları (3 seed ort. ± SD)",
                  [t for _, t in metrics], systems,
@@ -106,5 +110,6 @@ def draw_all(result, folder):
                  [t for _, t in groups], systems,
                  {s: [sub[s][k]["e2e_f1"]["mean"] for k, _ in groups] for s in systems},
                  {s: [sub[s][k]["e2e_f1"]["sd"] for k, _ in groups] for s in systems})
-    bootstrap_plot(folder / "bootstrap.png", result["bootstrap"])
+    bootstrap_plot(folder / "bootstrap.png", {**result["bootstrap"],
+                                              **result.get("bootstrap_extra", {})})
     confusion_plot(folder / "confusion.png", result["confusion_matrix"], systems)

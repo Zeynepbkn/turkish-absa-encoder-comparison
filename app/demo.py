@@ -254,7 +254,7 @@ def explorer_tab():
 def live_tab():
     selection = load_json("selection.json")
     config = load_config()
-    trained = [m for m in SYSTEMS if m != "ytu"] if selection else []
+    trained = [m for m in SYSTEMS if m != "ytu" and selection and f"{m}/ate" in selection["tags"]]
     a, b = st.columns(2)
     model = a.selectbox("Model", trained + ["ytu"], format_func=NAMES.get)
     seed = ate_tag = asc_tag = None
@@ -307,6 +307,17 @@ def fmt(value):
     return f"{value['mean']:.3f}" + (f" ± {value['sd']:.3f}" if value["sd"] is not None else "")
 
 
+def bootstrap_rows(comparisons):
+    rows = []
+    for name, v in comparisons.items():
+        a, b = name.split("-")
+        verdict = (f"üstün: {NAMES[a if v['difference'] > 0 else b]}" if v["significant"]
+                   else "belirgin fark yok")
+        rows.append({"Kıyas": f"{NAMES[a]} − {NAMES[b]}", "Fark": f"{v['difference']:+.4f}",
+                     "Aralık": f"[{v['low']:+.4f}, {v['high']:+.4f}]", "Karar": verdict})
+    return rows
+
+
 def results_tab():
     report = load_json("report.json")
     if not report:
@@ -315,14 +326,20 @@ def results_tab():
     st.caption(f"Test seti: {report['test_sentences']} cümle. Eğitilen modellerde 3 seed "
                "ortalaması ± SD. YTÜ hazır modeldir (ek veriyle eğitilmiş), sıralamaya girmez.")
     main = report["main"]
-    best = max((m for m in SYSTEMS if m != "ytu"), key=lambda m: main[m]["e2e_f1"]["mean"])
-    tie = next(v for k, v in report["bootstrap"].items() if k == "berturk-xlmr")
-    cards = [("Önerilen model", NAMES["berturk"], "Ana metrikte XLM-RoBERTa ile eşit; 2,5 kat küçük"),
-             ("En yüksek uçtan uca F1", f"{main[best]['e2e_f1']['mean']:.3f}", NAMES[best]),
-             ("BERTurk − XLM-RoBERTa", f"{tie['difference']:+.3f}",
-              "belirgin fark yok" if not tie["significant"] else "anlamlı fark"),
-             ("Test seti", f"{report['test_sentences']:,}".replace(",", "."), "cümle, bir kez değerlendirildi")]
-    for column, (title, value, note) in zip(st.columns(4), cards):
+    shown = [m for m in SYSTEMS if m in main]
+    best = max((m for m in shown if m != "ytu"), key=lambda m: main[m]["e2e_f1"]["mean"])
+    tie = report["bootstrap"]["berturk-xlmr"]
+    cards = [("En yüksek uçtan uca F1", f"{main[best]['e2e_f1']['mean']:.3f}", NAMES[best]),
+             ("Ana deney: BERTurk − XLM-RoBERTa", f"{tie['difference']:+.3f}",
+              ("belirgin fark yok" if not tie["significant"] else "anlamlı fark")
+              + "; BERTurk 2,5 kat küçük")]
+    extra = report.get("bootstrap_extra", {}).get("modernbert-berturk")
+    if extra:
+        cards.append(("Ek deney: ModernBERT-TR − BERTurk", f"{extra['difference']:+.3f}",
+                      "anlamlı fark" if extra["significant"] else "belirgin fark yok"))
+    cards.append(("Test seti", f"{report['test_sentences']:,}".replace(",", "."),
+                  "cümle, her model bir kez değerlendirildi"))
+    for column, (title, value, note) in zip(st.columns(len(cards)), cards):
         column.markdown(
             f'<div style="border-radius:12px;padding:14px;background:rgba(37,125,224,.08);height:100%">'
             f'<div style="font-size:.85rem;color:#888">{title}</div>'
@@ -333,18 +350,16 @@ def results_tab():
                "text_pair_f1": "Metin tabanlı çift F1", "exact_match": "Tam doğru cümle"}
     st.subheader("Ana tablo")
     st.dataframe(pd.DataFrame([{"Model": NAMES[m], **{t: fmt(main[m][k]) for k, t in columns.items()}}
-                               for m in SYSTEMS]), hide_index=True, width="stretch")
+                               for m in shown]), hide_index=True, width="stretch")
     st.image(str(RESULTS / "figures" / "main_scores.png"))
 
     st.subheader("Hangi model daha iyi? (eşleştirilmiş bootstrap, %98,3 aralık)")
-    rows = []
-    for name, v in report["bootstrap"].items():
-        a, b = name.split("-")
-        verdict = (f"üstün: {NAMES[a if v['difference'] > 0 else b]}" if v["significant"]
-                   else "belirgin fark yok")
-        rows.append({"Kıyas": f"{NAMES[a]} − {NAMES[b]}", "Fark": f"{v['difference']:+.4f}",
-                     "Aralık": f"[{v['low']:+.4f}, {v['high']:+.4f}]", "Karar": verdict})
+    rows = bootstrap_rows(report["bootstrap"])
     st.dataframe(rows, hide_index=True, width="stretch")
+    if report.get("bootstrap_extra"):
+        st.markdown("**Ek deney (plan §12):** ModernBERT-TR aynı protokolle, yalnız ABSA-TR ile "
+                    "eğitildi. Ana sonuç değişmez; kıyaslar ayrı Bonferroni ailesidir.")
+        st.dataframe(bootstrap_rows(report["bootstrap_extra"]), hide_index=True, width="stretch")
     st.image(str(RESULTS / "figures" / "bootstrap.png"))
 
     cost = report.get("benchmark")
@@ -353,7 +368,7 @@ def results_tab():
         st.caption(f"{cost['device']}; gecikme batch 1, {cost['sentences']} test cümlesi, "
                    "seed 42 modelleri, float32.")
         rows = []
-        for m in SYSTEMS:
+        for m in [m for m in shown if m in cost["systems"]]:
             row, train = cost["systems"][m], cost["systems"][m].get("training")
             rows.append({"Model": NAMES[m],
                          "Parametre (M)": round(sum(row["parameters_m"].values())),

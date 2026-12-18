@@ -144,10 +144,13 @@ def score_main():
                 for r in read_jsonl(folder / f"{name}.jsonl")}
 
     systems = {"ytu": [load("test_ytu")]}
-    for model in ("berturk", "xlmr", "mmbert"):
-        ate, asc = tags[f"{model}/ate"], tags[f"{model}/asc"]
-        systems[model] = [load(f"test_{model}_{ate}_{asc}_seed{seed}")
-                          for seed in config["training"]["seeds"]]
+    for model in ("berturk", "xlmr", "mmbert", "modernbert"):  # modernbert: ek deney (§12)
+        if f"{model}/ate" not in tags:
+            continue
+        names = [f"test_{model}_{tags[f'{model}/ate']}_{tags[f'{model}/asc']}_seed{seed}"
+                 for seed in config["training"]["seeds"]]
+        if all((folder / f"{name}.jsonl").exists() for name in names):
+            systems[model] = [load(name) for name in names]
     result = benchmark(labels, dataset, systems)
     out = ROOT / "results" / "human_benchmark.json"
     out.write_text(json.dumps(result, indent=2), encoding="utf-8")
