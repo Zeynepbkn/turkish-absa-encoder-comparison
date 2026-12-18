@@ -323,3 +323,33 @@ Renkler: olumlu yeşil, olumsuz kırmızı, nötr gri; etiket ayrıca yazıyla g
 | Eğitimde NaN loss | float32 yükleme ve BF16; aşama 3'te her encoder için tek batch ile kontrol et |
 | Eğitim sırasında bellek hatası | Başka GPU uygulamalarını kapat. Küçük microbatch gerekirse effective batch 16 korunur ve belgelenir |
 | Kör etiketleme bozulur | Aşama 6 tamamlanmadan test gezgini açılmaz |
+
+---
+
+## 12. Ek deney: ModernBERT-TR (18.12.2026, eğitimden önce donduruldu)
+
+**Neden:** Ana deneyde YTÜ hazır modeli duyguda (ASC) bizim modellerden iyi çıktı. YTÜ modelleri `ytu-ce-cosmos/modernbert-tr-base` üzerine ABSA-TR'ye ek veriyle (çevrilmiş M-ABSA; ASC için ayrıca 11.470 giyim yorumu) eğitildi. Bu ek deney, aynı temel encoder'ı **yalnız ABSA-TR ve bu planın kurallarıyla** eğiterek iki soruyu cevaplar:
+
+1. Türkçe ModernBERT, aynı koşullarda BERTurk, XLM-RoBERTa ve mmBERT'e göre nerede durur?
+2. YTÜ'nün üstünlüğü encoder'dan mı, ek veri ve ayarlardan mı geliyor?
+
+**Dürüstlük notu:** Bu bölüm ana test sonuçları görüldükten sonra, ama bu modelin hiçbir eğitimi başlamadan yazıldı ve git geçmişine eğitimden önce işlendi. Bu modelin hiçbir seçimi test setini kullanmaz.
+
+**Model:** `ytu-ce-cosmos/modernbert-tr-base`, revizyon `d16b9da8f7dc0eadf8946255ee5f38042bdf59c2`, Apache-2.0, 149 M parametre. Head, `transformers`'ın standart sınıflandırma head'idir (config varsayılanı mean pooling; mmBERT ile aynı). 256 token sınırı yeterlidir: en uzun ATE girdisi 157, en uzun ASC girdisi 162 token. 32 örnekle overfit kontrolü geçti.
+
+**Protokol (§6 ile birebir aynı, hiçbir değişiklik yok):**
+
+- Sınıf ağırlığı: ana deneyin kararı (ağırlıksız) aynen kullanılır.
+- LR araması: {1e-5, 2e-5, 4e-5}, seed 42, dev ile seçilir. Eşitlik kuralı §6'daki gibidir.
+- Final: seçilen LR ile seed 123 ve 2026.
+- Diğer ayarlar aynıdır: batch 16, max_length 256, AdamW, weight decay 0,01, %10 warmup, ≤10 epoch, patience 2, BF16 autocast.
+- Komut: `python -m absa.experiment`. Var olan koşular atlanır, yalnız bu model eğitilir.
+- Dev sonucu ne çıkarsa çıksın, test bir kez değerlendirilir ve sonuç raporlanır. Kötü sonuç gizlenmez, ayar değiştirilip tekrar denenmez.
+
+**Değerlendirme:**
+
+- Metrikler §7.1'deki gibidir. §7.2'deki üç ana kıyas ve ana sonuç **değişmez**.
+- Ek kıyaslar, uçtan uca F1 üzerinden, eşleştirilmiş bootstrap ile yapılır (10.000 tekrar, 3 seed ortalaması, Bonferroni ile %98,3 aralık): ModernBERT-TR − BERTurk, ModernBERT-TR − XLM-RoBERTa, ModernBERT-TR − mmBERT.
+- ModernBERT-TR ile YTÜ arasındaki fark betimsel verilir, çünkü YTÜ'de tek checkpoint var. Bu fark ek veri ve ayarların toplam etkisini gösterir; tek bir nedene bağlanmaz.
+- Alt gruplar, maliyet ölçümü ve 40 yorumluk insan benchmark'ı aynı yöntemle bu model için de hesaplanır (betimsel).
+- Sonuçlar raporda ve README'de **"ek deney"** başlığıyla verilir.

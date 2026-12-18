@@ -27,6 +27,10 @@ models:
     trainable: true
     ate: {repo: jhu-clsp/mmBERT-base, revision: c5955035435e2bf121cde7f3c8863ef52ff35d82}
     asc: {repo: jhu-clsp/mmBERT-base, revision: c5955035435e2bf121cde7f3c8863ef52ff35d82}
+  modernbert:               # ek deney (plan §11): YTÜ'nün temel encoder'ı, yalnız ABSA-TR ile
+    trainable: true
+    ate: {repo: ytu-ce-cosmos/modernbert-tr-base, revision: d16b9da8f7dc0eadf8946255ee5f38042bdf59c2}
+    asc: {repo: ytu-ce-cosmos/modernbert-tr-base, revision: d16b9da8f7dc0eadf8946255ee5f38042bdf59c2}
   ytu:                      # dış referans: hazır ağırlık, eğitilmez
     trainable: false
     ate: {repo: ytu-ce-cosmos/modernbert-tr-absa-extraction, revision: 91e25ef961d51991a7c92ed95c794d7afac24523}
