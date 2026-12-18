@@ -13,6 +13,8 @@ import pandas as pd
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import architecture  # noqa: E402
 from absa import ROOT, load_config  # noqa: E402
 from absa.data import load_split, read_jsonl, surface  # noqa: E402
 from absa.evaluate import NAMES, PREDICTIONS, SYSTEMS, prediction_files  # noqa: E402
@@ -409,10 +411,17 @@ st.set_page_config(page_title="Türkçe ABSA", layout="wide")
 st.title("Türkçe ABSA")
 st.caption("Veri seti etiketleri yapay zekâ modelleriyle üretilmiştir; kesin doğru kabul edilmemelidir. "
            "Skor, modelin kendi güven değeridir, olasılık değildir.")
-explorer, live, results = st.tabs(["🔍 Test gezgini", "✍️ Canlı deneme", "📊 Sonuçlar"])
+explorer, live, results, design = st.tabs(
+    ["🔍 Test gezgini", "✍️ Canlı deneme", "📊 Sonuçlar", "🏗️ Eğitim mimarisi"])
 with explorer:
     explorer_tab()
 with live:
     live_tab()
 with results:
     results_tab()
+with design:
+    selection = load_json("selection.json")
+    if selection:
+        architecture.render(selection, load_config(), colored)
+    else:
+        st.info("Önce eğitim: python -m absa.experiment")

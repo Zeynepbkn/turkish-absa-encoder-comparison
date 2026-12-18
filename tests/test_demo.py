@@ -17,7 +17,7 @@ def app():
 
 
 def test_tabs_and_results(app):
-    assert [t.label for t in app.tabs] == ["🔍 Test gezgini", "✍️ Canlı deneme", "📊 Sonuçlar"]
+    assert [t.label for t in app.tabs] == ["🔍 Test gezgini", "✍️ Canlı deneme", "📊 Sonuçlar", "🏗️ Eğitim mimarisi"]
     texts = " ".join(m.value for m in app.markdown)
     assert "Veri setinin cevabı" in texts and "BERTurk" in texts and "YTÜ" in texts
     tables = [d.value for d in app.dataframe]
@@ -44,3 +44,15 @@ def test_live_prediction_with_trained_model(app):
     predict.click().run(timeout=180)
     assert not app.exception
     assert any('"polarity"' in c.value for c in app.code)
+
+
+
+def test_architecture_tab_for_every_encoder(app):
+    texts = " ".join(m.value for m in app.markdown)
+    assert "B-ASP" in texts and "-100 (devam)" in texts
+    for model in ("berturk", "xlmr", "mmbert", "modernbert"):
+        app.radio(key="arch_model").set_value(model).run()
+        assert not app.exception
+        charts = [c.proto.spec for c in app.get("graphviz_chart")]
+        assert len(charts) == 3
+        assert "MODEL 1" in charts[0] and "Sınıf ağırlığı" in charts[1] and "MODEL 2" in charts[2]

@@ -78,11 +78,12 @@ For each encoder this means 2 models × 3 seeds = **6 fine-tuned models** in the
 
 The YTÜ reference has the same two-model structure (`modernbert-tr-absa-extraction` + `modernbert-tr-absa-polarity`). The published BERTurk pipeline on the Hub contains both models, in the `ate/` and `asc/` folders.
 
-The included Streamlit app (`python -m streamlit run app/demo.py`) has three tabs:
+The included Streamlit app (`python -m streamlit run app/demo.py`) has four tabs:
 
 - **Test explorer:** browse all 3,350 test sentences. The dataset answer is shown next to each model's prediction. Every target is marked as correct, wrong sentiment, missed or extra. You can filter by domain, subgroup or text, or show only the sentences where one model failed.
 - **Live demo:** type any Turkish review.
 - **Results:** tables and figures.
+- **Training architecture:** the two-model design drawn step by step for the chosen encoder. It uses a real training sentence to show the word-level BIO labels, how that encoder's tokenizer splits the words (with `-100` on non-first sub-words), the ASC input pairs, the learning-rate search with its dev scores, and how the two models run one after the other at prediction time.
 
 The example sentence below (test id `b1636`) was chosen because the models disagree on it; it is not a typical case. XLM-RoBERTa, ModernBERT-TR and YTÜ tag the whole phrase "Ürün kalite" instead of "kalite".
 
@@ -91,6 +92,13 @@ The example sentence below (test id `b1636`) was chosen because the models disag
 | Live demo | Results tab |
 |---|---|
 | ![Live prediction for a typed review](docs/images/live.png) | ![Summary cards and main results table](docs/images/results.png) |
+
+<details>
+<summary><b>Training architecture tab</b> (click to expand)</summary>
+
+![Training architecture tab: overview, BIO labels, sub-word tokens, ASC pairs, training protocol and inference flow](docs/images/architecture.png)
+
+</details>
 
 ## Results
 
@@ -208,7 +216,7 @@ python -m venv .venv && .venv\Scripts\activate      # Linux/macOS: source .venv/
 pip install -r requirements.txt                     # install the CUDA build of torch first if needed
 
 python -m absa.data            # download pinned ABSA-TR, repair spans → data/processed/
-python -m pytest tests         # 47 tests
+python -m pytest tests         # 48 tests
 python -m absa.experiment      # class weights → LR search → final seeds (~4 h on an RTX 5060 Ti, all four encoders)
 
 # test evaluation (once), for each model and seed; the chosen tags are in results/selection.json
@@ -252,7 +260,8 @@ absa/
   human.py           human benchmark selection, freezing and scoring
   hub.py             Hugging Face Hub download/upload of the recommended model
 app/
-  demo.py            Streamlit: test explorer, live demo, results
+  demo.py            Streamlit: test explorer, live demo, results, training architecture
+  architecture.py    the training-architecture tab (diagrams from saved configs and run records)
   annotate.py        Streamlit: blind annotation tool (guideline: kilavuz.md)
 data/human/          selection manifest, blind tasks, frozen human labels (labels.jsonl)
 results/             predictions/*.jsonl, report.md / report.json, architecture.md, training.md,
