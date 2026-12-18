@@ -1,0 +1,162 @@
+{
+  "model": "xlmr",
+  "task": "ate",
+  "seed": 42,
+  "lr": 1e-05,
+  "class_weights": "none",
+  "overfit": null,
+  "metric": "span_f1",
+  "best_dev": 0.6759443339960238,
+  "best_epoch": 4.0,
+  "epochs_run": 6.0,
+  "train_examples": 11993,
+  "dev_examples": 688,
+  "seconds": 323,
+  "peak_vram_gib": 4.48,
+  "model_spec": {
+    "repo": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  "data_revision": "530528cc10b8c73161516254aa1ccf44f8981691",
+  "training": {
+    "max_length": 256,
+    "batch_size": 16,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_epochs": 10,
+    "early_stopping_patience": 2,
+    "learning_rates": [
+      1e-05,
+      2e-05,
+      4e-05
+    ],
+    "default_learning_rate": 2e-05,
+    "seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.9.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti"
+  },
+  "log_history": [
+    {
+      "loss": 0.35765311686197915,
+      "grad_norm": 15.112281799316406,
+      "learning_rate": 9.986666666666667e-06,
+      "epoch": 1.0,
+      "step": 750
+    },
+    {
+      "eval_loss": 0.25722557306289673,
+      "eval_span_f1": 0.6417415996213914,
+      "eval_runtime": 0.4805,
+      "eval_samples_per_second": 1431.984,
+      "eval_steps_per_second": 22.895,
+      "epoch": 1.0,
+      "step": 750
+    },
+    {
+      "loss": 0.1854971923828125,
+      "grad_norm": 3.4776642322540283,
+      "learning_rate": 8.89037037037037e-06,
+      "epoch": 2.0,
+      "step": 1500
+    },
+    {
+      "eval_loss": 0.24603040516376495,
+      "eval_span_f1": 0.662873399715505,
+      "eval_runtime": 0.4805,
+      "eval_samples_per_second": 1431.814,
+      "eval_steps_per_second": 22.892,
+      "epoch": 2.0,
+      "step": 1500
+    },
+    {
+      "loss": 0.1550746358235677,
+      "grad_norm": 4.351546764373779,
+      "learning_rate": 7.77925925925926e-06,
+      "epoch": 3.0,
+      "step": 2250
+    },
+    {
+      "eval_loss": 0.2633884847164154,
+      "eval_span_f1": 0.6620553359683794,
+      "eval_runtime": 0.4815,
+      "eval_samples_per_second": 1428.832,
+      "eval_steps_per_second": 22.845,
+      "epoch": 3.0,
+      "step": 2250
+    },
+    {
+      "loss": 0.13143804931640626,
+      "grad_norm": 6.51311731338501,
+      "learning_rate": 6.668148148148149e-06,
+      "epoch": 4.0,
+      "step": 3000
+    },
+    {
+      "eval_loss": 0.2608206570148468,
+      "eval_span_f1": 0.6759443339960238,
+      "eval_runtime": 0.4766,
+      "eval_samples_per_second": 1443.582,
+      "eval_steps_per_second": 23.081,
+      "epoch": 4.0,
+      "step": 3000
+    },
+    {
+      "loss": 0.10905178833007813,
+      "grad_norm": 3.3668997287750244,
+      "learning_rate": 5.557037037037037e-06,
+      "epoch": 5.0,
+      "step": 3750
+    },
+    {
+      "eval_loss": 0.28217849135398865,
+      "eval_span_f1": 0.670487106017192,
+      "eval_runtime": 0.4777,
+      "eval_samples_per_second": 1440.199,
+      "eval_steps_per_second": 23.026,
+      "epoch": 5.0,
+      "step": 3750
+    },
+    {
+      "loss": 0.09468587239583333,
+      "grad_norm": 5.80832576751709,
+      "learning_rate": 4.4459259259259264e-06,
+      "epoch": 6.0,
+      "step": 4500
+    },
+    {
+      "eval_loss": 0.29480692744255066,
+      "eval_span_f1": 0.670748940178992,
+      "eval_runtime": 0.486,
+      "eval_samples_per_second": 1415.645,
+      "eval_steps_per_second": 22.634,
+      "epoch": 6.0,
+      "step": 4500
+    },
+    {
+      "train_runtime": 322.4371,
+      "train_samples_per_second": 371.949,
+      "train_steps_per_second": 23.26,
+      "total_flos": 2251422617778576.0,
+      "train_loss": 0.1722334425184462,
+      "epoch": 6.0,
+      "step": 4500
+    },
+    {
+      "eval_loss": 0.2608206570148468,
+      "eval_span_f1": 0.6759443339960238,
+      "eval_runtime": 0.4829,
+      "eval_samples_per_second": 1424.777,
+      "eval_steps_per_second": 22.78,
+      "epoch": 6.0,
+      "step": 4500
+    }
+  ]
+}

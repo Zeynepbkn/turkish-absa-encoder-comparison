@@ -1,0 +1,688 @@
+{"pool_id": "b0002", "pred": [[7, 10, "negative", 0.8534]], "gold_asc": [["negative", 0.9004]]}
+{"pool_id": "b0012", "pred": [[13, 15, "negative", 0.921], [18, 19, "negative", 0.4591]], "gold_asc": [["negative", 0.8983], ["negative", 0.921], ["negative", 0.4591]]}
+{"pool_id": "b0034", "pred": [], "gold_asc": []}
+{"pool_id": "b0043", "pred": [], "gold_asc": []}
+{"pool_id": "b0055", "pred": [[3, 4, "positive", 0.9597], [6, 7, "positive", 0.9632], [8, 9, "positive", 0.9666], [10, 11, "positive", 0.9604], [12, 14, "positive", 0.9638], [15, 17, "positive", 0.961], [18, 19, "positive", 0.9637], [27, 28, "positive", 0.9575]], "gold_asc": [["positive", 0.9619], ["positive", 0.9632], ["positive", 0.9666], ["positive", 0.9604], ["positive", 0.9631], ["positive", 0.961], ["positive", 0.9637], ["positive", 0.9575]]}
+{"pool_id": "b0056", "pred": [[23, 24, "positive", 0.9213], [24, 25, "positive", 0.7892], [25, 26, "positive", 0.9239], [27, 28, "positive", 0.9078], [33, 34, "positive", 0.7892], [34, 35, "positive", 0.8773]], "gold_asc": [["positive", 0.9213], ["positive", 0.9239], ["positive", 0.9078]]}
+{"pool_id": "b0058", "pred": [], "gold_asc": []}
+{"pool_id": "b0077", "pred": [[0, 2, "positive", 0.9274], [15, 17, "positive", 0.9426]], "gold_asc": [["positive", 0.9274], ["positive", 0.9426]]}
+{"pool_id": "b0078", "pred": [[2, 4, "positive", 0.9365], [5, 6, "positive", 0.8982]], "gold_asc": [["positive", 0.9365], ["positive", 0.8982]]}
+{"pool_id": "b0079", "pred": [[3, 4, "positive", 0.9346]], "gold_asc": [["positive", 0.9346]]}
+{"pool_id": "b0084", "pred": [[16, 18, "negative", 0.6663]], "gold_asc": [["negative", 0.537]]}
+{"pool_id": "b0085", "pred": [], "gold_asc": []}
+{"pool_id": "b0086", "pred": [], "gold_asc": [["neutral", 0.4684]]}
+{"pool_id": "b0092", "pred": [[6, 8, "negative", 0.799]], "gold_asc": [["negative", 0.799]]}
+{"pool_id": "b0098", "pred": [[12, 13, "negative", 0.765]], "gold_asc": [["negative", 0.7484]]}
+{"pool_id": "b0099", "pred": [], "gold_asc": []}
+{"pool_id": "b0105", "pred": [[6, 7, "negative", 0.9222]], "gold_asc": [["negative", 0.9222]]}
+{"pool_id": "b0108", "pred": [[11, 12, "positive", 0.9478]], "gold_asc": [["positive", 0.9013], ["positive", 0.9478]]}
+{"pool_id": "b0121", "pred": [[4, 5, "positive", 0.9577]], "gold_asc": [["positive", 0.9577]]}
+{"pool_id": "b0126", "pred": [], "gold_asc": []}
+{"pool_id": "b0127", "pred": [[2, 3, "negative", 0.9129], [12, 13, "negative", 0.8751]], "gold_asc": [["negative", 0.8896]]}
+{"pool_id": "b0133", "pred": [], "gold_asc": []}
+{"pool_id": "b0134", "pred": [[2, 3, "positive", 0.5311], [3, 4, "positive", 0.7896], [8, 9, "positive", 0.6854], [21, 22, "positive", 0.4799]], "gold_asc": [["positive", 0.5311], ["positive", 0.554], ["negative", 0.7955]]}
+{"pool_id": "b0148", "pred": [[2, 3, "positive", 0.9288]], "gold_asc": [["positive", 0.9224]]}
+{"pool_id": "b0165", "pred": [[1, 2, "negative", 0.8038], [12, 13, "negative", 0.8579], [15, 16, "negative", 0.8694]], "gold_asc": [["negative", 0.8038], ["negative", 0.8694]]}
+{"pool_id": "b0195", "pred": [[3, 4, "positive", 0.757], [7, 8, "negative", 0.8993]], "gold_asc": [["positive", 0.757], ["negative", 0.8993]]}
+{"pool_id": "b0200", "pred": [[10, 11, "positive", 0.6644]], "gold_asc": [["positive", 0.6644]]}
+{"pool_id": "b0204", "pred": [[0, 1, "negative", 0.5404]], "gold_asc": [["negative", 0.5404]]}
+{"pool_id": "b0205", "pred": [[0, 1, "positive", 0.9294]], "gold_asc": [["positive", 0.9316]]}
+{"pool_id": "b0207", "pred": [[2, 3, "negative", 0.9336], [6, 7, "negative", 0.9378]], "gold_asc": []}
+{"pool_id": "b0239", "pred": [], "gold_asc": [["positive", 0.8264]]}
+{"pool_id": "b0240", "pred": [[0, 1, "negative", 0.9073], [5, 6, "negative", 0.9143], [10, 11, "negative", 0.9269]], "gold_asc": [["negative", 0.9073], ["negative", 0.9269]]}
+{"pool_id": "b0241", "pred": [[1, 2, "negative", 0.8674], [8, 9, "positive", 0.5494], [10, 11, "negative", 0.7724], [11, 12, "positive", 0.4862]], "gold_asc": [["negative", 0.8674], ["negative", 0.8484], ["positive", 0.5494], ["positive", 0.4862]]}
+{"pool_id": "b0248", "pred": [[19, 20, "negative", 0.5586], [21, 22, "positive", 0.9127]], "gold_asc": [["positive", 0.9127], ["positive", 0.9142]]}
+{"pool_id": "b0250", "pred": [[0, 2, "positive", 0.6614], [6, 8, "negative", 0.7919]], "gold_asc": [["positive", 0.6614]]}
+{"pool_id": "b0264", "pred": [[0, 2, "negative", 0.9019]], "gold_asc": [["negative", 0.842], ["negative", 0.774]]}
+{"pool_id": "b0267", "pred": [[4, 6, "positive", 0.7351]], "gold_asc": [["negative", 0.5327]]}
+{"pool_id": "b0269", "pred": [[0, 1, "negative", 0.7611]], "gold_asc": [["negative", 0.9247], ["negative", 0.8727]]}
+{"pool_id": "b0278", "pred": [[39, 40, "positive", 0.8153], [56, 57, "positive", 0.9164]], "gold_asc": [["positive", 0.9035], ["positive", 0.7555], ["positive", 0.9164]]}
+{"pool_id": "b0280", "pred": [[2, 3, "positive", 0.9374], [5, 7, "positive", 0.936]], "gold_asc": [["positive", 0.9374], ["positive", 0.936]]}
+{"pool_id": "b0299", "pred": [[5, 6, "positive", 0.6761]], "gold_asc": [["negative", 0.8684], ["positive", 0.6761]]}
+{"pool_id": "b0315", "pred": [], "gold_asc": []}
+{"pool_id": "b0316", "pred": [[2, 3, "positive", 0.7463], [6, 7, "positive", 0.9035]], "gold_asc": [["positive", 0.9035]]}
+{"pool_id": "b0322", "pred": [[5, 7, "positive", 0.9464]], "gold_asc": [["positive", 0.5805], ["positive", 0.9422]]}
+{"pool_id": "b0323", "pred": [[5, 6, "positive", 0.4415]], "gold_asc": [["positive", 0.4594]]}
+{"pool_id": "b0329", "pred": [[0, 1, "negative", 0.8504], [7, 8, "negative", 0.9041]], "gold_asc": []}
+{"pool_id": "b0335", "pred": [[0, 1, "positive", 0.8807], [5, 6, "positive", 0.8922]], "gold_asc": [["positive", 0.8807], ["positive", 0.8922]]}
+{"pool_id": "b0346", "pred": [[0, 1, "positive", 0.9511], [9, 10, "positive", 0.913], [14, 15, "positive", 0.9506]], "gold_asc": [["positive", 0.9511], ["positive", 0.9222], ["positive", 0.9506]]}
+{"pool_id": "b0347", "pred": [[0, 1, "positive", 0.5951], [5, 6, "positive", 0.9367]], "gold_asc": [["positive", 0.5951], ["positive", 0.9367]]}
+{"pool_id": "b0350", "pred": [[0, 1, "negative", 0.9021]], "gold_asc": [["negative", 0.9021]]}
+{"pool_id": "b0357", "pred": [[9, 10, "negative", 0.8397]], "gold_asc": [["positive", 0.9126], ["negative", 0.8397]]}
+{"pool_id": "b0359", "pred": [[1, 2, "positive", 0.8858]], "gold_asc": [["positive", 0.8783], ["positive", 0.8427], ["positive", 0.8365], ["positive", 0.915]]}
+{"pool_id": "b0363", "pred": [[7, 9, "negative", 0.8911]], "gold_asc": [["negative", 0.8328], ["negative", 0.8911]]}
+{"pool_id": "b0367", "pred": [[1, 2, "positive", 0.9028], [5, 6, "negative", 0.9067], [9, 10, "negative", 0.8979]], "gold_asc": [["positive", 0.849], ["negative", 0.9067], ["negative", 0.8979]]}
+{"pool_id": "b0390", "pred": [[11, 12, "negative", 0.938]], "gold_asc": [["negative", 0.938]]}
+{"pool_id": "b0418", "pred": [], "gold_asc": []}
+{"pool_id": "b0425", "pred": [[1, 2, "positive", 0.9534], [4, 5, "positive", 0.9534]], "gold_asc": [["positive", 0.9534], ["positive", 0.9534]]}
+{"pool_id": "b0427", "pred": [[22, 24, "negative", 0.9255], [31, 32, "negative", 0.8867]], "gold_asc": [["negative", 0.9023], ["negative", 0.9255], ["positive", 0.6439], ["negative", 0.8867]]}
+{"pool_id": "b0437", "pred": [[1, 4, "negative", 0.4558]], "gold_asc": [["negative", 0.4558]]}
+{"pool_id": "b0442", "pred": [[3, 4, "positive", 0.9363], [46, 47, "positive", 0.7102]], "gold_asc": [["positive", 0.9363], ["positive", 0.7102]]}
+{"pool_id": "b0452", "pred": [[3, 4, "negative", 0.8442]], "gold_asc": [["negative", 0.8442]]}
+{"pool_id": "b0457", "pred": [[0, 1, "negative", 0.4885], [8, 9, "negative", 0.8771], [12, 13, "negative", 0.837]], "gold_asc": [["negative", 0.5738], ["negative", 0.837]]}
+{"pool_id": "b0465", "pred": [[9, 10, "negative", 0.8526]], "gold_asc": [["negative", 0.8526]]}
+{"pool_id": "b0466", "pred": [[2, 3, "negative", 0.9206]], "gold_asc": [["negative", 0.9206]]}
+{"pool_id": "b0470", "pred": [[0, 6, "positive", 0.9305], [9, 10, "positive", 0.9462], [14, 15, "positive", 0.7299], [30, 33, "positive", 0.9372]], "gold_asc": [["positive", 0.9464], ["positive", 0.7299], ["positive", 0.9301]]}
+{"pool_id": "b0478", "pred": [[0, 2, "positive", 0.8986], [23, 24, "positive", 0.8021]], "gold_asc": [["positive", 0.9005], ["positive", 0.9307], ["positive", 0.9366], ["positive", 0.924]]}
+{"pool_id": "b0482", "pred": [[2, 3, "negative", 0.5915], [7, 8, "negative", 0.6837], [13, 14, "negative", 0.7617]], "gold_asc": [["negative", 0.5915]]}
+{"pool_id": "b0512", "pred": [[5, 6, "negative", 0.806]], "gold_asc": [["negative", 0.806]]}
+{"pool_id": "b0514", "pred": [[3, 4, "negative", 0.5592]], "gold_asc": [["negative", 0.5592]]}
+{"pool_id": "b0515", "pred": [[1, 2, "positive", 0.879]], "gold_asc": [["positive", 0.879]]}
+{"pool_id": "b0523", "pred": [[2, 3, "positive", 0.4372]], "gold_asc": [["positive", 0.4372]]}
+{"pool_id": "b0525", "pred": [[15, 16, "negative", 0.9078]], "gold_asc": [["negative", 0.9469]]}
+{"pool_id": "b0528", "pred": [[5, 6, "positive", 0.933], [7, 8, "positive", 0.9263], [18, 19, "positive", 0.9297]], "gold_asc": [["positive", 0.9458], ["positive", 0.9285], ["positive", 0.9297]]}
+{"pool_id": "b0549", "pred": [[7, 8, "neutral", 0.7918]], "gold_asc": [["neutral", 0.7918]]}
+{"pool_id": "b0551", "pred": [[3, 4, "positive", 0.9399], [19, 20, "positive", 0.9362]], "gold_asc": [["positive", 0.9399], ["positive", 0.9362]]}
+{"pool_id": "b0555", "pred": [], "gold_asc": [["negative", 0.9404]]}
+{"pool_id": "b0568", "pred": [[3, 5, "negative", 0.8899], [7, 9, "negative", 0.9006]], "gold_asc": [["neutral", 0.6823], ["negative", 0.8899], ["negative", 0.9006]]}
+{"pool_id": "b0576", "pred": [], "gold_asc": []}
+{"pool_id": "b0577", "pred": [[0, 1, "negative", 0.7612]], "gold_asc": [["negative", 0.7612]]}
+{"pool_id": "b0579", "pred": [[0, 1, "negative", 0.9214], [12, 13, "negative", 0.9021], [17, 18, "negative", 0.9092]], "gold_asc": [["negative", 0.9214], ["negative", 0.9092]]}
+{"pool_id": "b0589", "pred": [[12, 13, "positive", 0.9259], [13, 14, "positive", 0.5359], [14, 15, "positive", 0.5359], [15, 16, "positive", 0.5359], [16, 18, "positive", 0.8472], [19, 21, "positive", 0.8473], [22, 24, "positive", 0.8639]], "gold_asc": [["positive", 0.8376], ["positive", 0.9259], ["positive", 0.8712]]}
+{"pool_id": "b0592", "pred": [[0, 1, "negative", 0.8715], [2, 3, "negative", 0.8492], [5, 6, "negative", 0.8513]], "gold_asc": [["negative", 0.8715], ["negative", 0.8492], ["negative", 0.8513]]}
+{"pool_id": "b0596", "pred": [[0, 1, "positive", 0.8764], [2, 3, "positive", 0.8451], [7, 9, "negative", 0.9323]], "gold_asc": [["positive", 0.8764], ["positive", 0.8451], ["negative", 0.9269]]}
+{"pool_id": "b0605", "pred": [[3, 4, "negative", 0.9056]], "gold_asc": []}
+{"pool_id": "b0613", "pred": [[11, 12, "negative", 0.6782]], "gold_asc": [["negative", 0.8332]]}
+{"pool_id": "b0639", "pred": [[11, 15, "positive", 0.8897], [23, 24, "positive", 0.8676]], "gold_asc": [["positive", 0.8897], ["positive", 0.8676]]}
+{"pool_id": "b0653", "pred": [[0, 1, "positive", 0.9575], [6, 8, "positive", 0.9451], [20, 21, "positive", 0.9575], [24, 25, "positive", 0.9561]], "gold_asc": [["positive", 0.9575], ["positive", 0.9418], ["positive", 0.9562], ["positive", 0.9506], ["positive", 0.9572], ["positive", 0.9561]]}
+{"pool_id": "b0659", "pred": [[0, 3, "positive", 0.8824], [6, 7, "negative", 0.8469], [7, 9, "negative", 0.8854]], "gold_asc": [["positive", 0.8782], ["negative", 0.8469]]}
+{"pool_id": "b0666", "pred": [[5, 8, "negative", 0.9456], [10, 11, "negative", 0.9509], [12, 13, "negative", 0.9398], [14, 15, "negative", 0.9411], [17, 19, "negative", 0.9171]], "gold_asc": [["negative", 0.9456], ["negative", 0.9509], ["negative", 0.9411], ["negative", 0.9171], ["negative", 0.9155]]}
+{"pool_id": "b0704", "pred": [[0, 1, "positive", 0.9567]], "gold_asc": [["positive", 0.9567]]}
+{"pool_id": "b0706", "pred": [[2, 3, "positive", 0.9532], [3, 4, "positive", 0.9295], [4, 5, "positive", 0.9295], [5, 6, "positive", 0.9466]], "gold_asc": [["positive", 0.9532], ["positive", 0.9466]]}
+{"pool_id": "b0707", "pred": [[0, 1, "positive", 0.9361]], "gold_asc": [["positive", 0.9408]]}
+{"pool_id": "b0722", "pred": [[10, 11, "positive", 0.9441], [18, 19, "positive", 0.9515], [19, 20, "positive", 0.9423], [24, 26, "positive", 0.9504], [50, 52, "positive", 0.9286]], "gold_asc": [["positive", 0.9441], ["positive", 0.9515], ["positive", 0.9423], ["positive", 0.9504], ["positive", 0.9457]]}
+{"pool_id": "b0727", "pred": [[4, 5, "negative", 0.6069], [22, 23, "negative", 0.6144]], "gold_asc": [["negative", 0.6144], ["negative", 0.6692]]}
+{"pool_id": "b0757", "pred": [[3, 4, "negative", 0.7872]], "gold_asc": [["negative", 0.7872]]}
+{"pool_id": "b0761", "pred": [[7, 8, "negative", 0.9318]], "gold_asc": [["negative", 0.9318]]}
+{"pool_id": "b0766", "pred": [], "gold_asc": []}
+{"pool_id": "b0767", "pred": [[5, 6, "positive", 0.8799], [54, 55, "positive", 0.8761]], "gold_asc": [["positive", 0.7863], ["positive", 0.8565]]}
+{"pool_id": "b0773", "pred": [[4, 5, "positive", 0.7511]], "gold_asc": [["positive", 0.7511], ["negative", 0.9307]]}
+{"pool_id": "b0774", "pred": [], "gold_asc": [["positive", 0.7856]]}
+{"pool_id": "b0793", "pred": [[1, 2, "positive", 0.9], [3, 4, "positive", 0.9002], [8, 9, "negative", 0.8352], [17, 19, "positive", 0.8181], [28, 29, "negative", 0.8194], [35, 36, "positive", 0.8757]], "gold_asc": [["positive", 0.9002], ["negative", 0.8352], ["negative", 0.8194], ["positive", 0.8757]]}
+{"pool_id": "b0798", "pred": [[0, 1, "negative", 0.9032]], "gold_asc": [["negative", 0.9032], ["negative", 0.9345], ["negative", 0.9207]]}
+{"pool_id": "b0806", "pred": [[1, 2, "neutral", 0.3803]], "gold_asc": [["positive", 0.3818]]}
+{"pool_id": "b0819", "pred": [[2, 3, "positive", 0.8907], [5, 6, "positive", 0.9093]], "gold_asc": [["negative", 0.6126], ["positive", 0.9093]]}
+{"pool_id": "b0834", "pred": [], "gold_asc": []}
+{"pool_id": "b0840", "pred": [[1, 2, "negative", 0.7995], [6, 7, "positive", 0.9452]], "gold_asc": [["negative", 0.7995], ["positive", 0.9452]]}
+{"pool_id": "b0844", "pred": [[0, 2, "positive", 0.9115]], "gold_asc": [["positive", 0.9115], ["positive", 0.8994]]}
+{"pool_id": "b0849", "pred": [[0, 1, "negative", 0.6726]], "gold_asc": [["negative", 0.6726]]}
+{"pool_id": "b0851", "pred": [[3, 4, "positive", 0.9385], [8, 10, "positive", 0.9429]], "gold_asc": [["positive", 0.9385], ["positive", 0.9429]]}
+{"pool_id": "b0858", "pred": [[2, 3, "neutral", 0.4059]], "gold_asc": [["neutral", 0.4059]]}
+{"pool_id": "b0865", "pred": [], "gold_asc": []}
+{"pool_id": "b0868", "pred": [], "gold_asc": []}
+{"pool_id": "b0873", "pred": [[1, 2, "positive", 0.9104], [7, 8, "positive", 0.8398], [21, 23, "positive", 0.9369]], "gold_asc": [["positive", 0.9359]]}
+{"pool_id": "b0887", "pred": [[1, 2, "positive", 0.9561], [4, 5, "positive", 0.9457]], "gold_asc": [["positive", 0.9572], ["positive", 0.9444]]}
+{"pool_id": "b0888", "pred": [[1, 2, "positive", 0.666]], "gold_asc": []}
+{"pool_id": "b0894", "pred": [], "gold_asc": [["positive", 0.7871]]}
+{"pool_id": "b0897", "pred": [[16, 17, "positive", 0.9201], [20, 21, "positive", 0.9175]], "gold_asc": [["positive", 0.9201], ["positive", 0.8929], ["positive", 0.9175]]}
+{"pool_id": "b0912", "pred": [[7, 8, "positive", 0.9381], [9, 11, "positive", 0.9389], [15, 16, "positive", 0.9446]], "gold_asc": [["positive", 0.9381], ["positive", 0.9389], ["positive", 0.9446]]}
+{"pool_id": "b0924", "pred": [], "gold_asc": []}
+{"pool_id": "b0926", "pred": [], "gold_asc": [["positive", 0.8816]]}
+{"pool_id": "b0928", "pred": [[4, 5, "negative", 0.8583]], "gold_asc": [["negative", 0.8227], ["negative", 0.8535]]}
+{"pool_id": "b0935", "pred": [[7, 10, "positive", 0.7528], [12, 14, "positive", 0.8392], [18, 19, "positive", 0.8825], [20, 21, "positive", 0.8382]], "gold_asc": [["positive", 0.842], ["positive", 0.8392], ["positive", 0.8825], ["positive", 0.8382]]}
+{"pool_id": "b0939", "pred": [[3, 6, "neutral", 0.7228]], "gold_asc": [["neutral", 0.7228]]}
+{"pool_id": "b0950", "pred": [[1, 3, "positive", 0.9469], [6, 7, "positive", 0.933], [16, 17, "positive", 0.9481], [39, 41, "positive", 0.9423]], "gold_asc": [["positive", 0.9469], ["positive", 0.9492], ["positive", 0.9488], ["positive", 0.9481], ["positive", 0.9423]]}
+{"pool_id": "b0962", "pred": [[0, 1, "negative", 0.8693], [9, 10, "positive", 0.6329]], "gold_asc": [["negative", 0.8693], ["positive", 0.6329]]}
+{"pool_id": "b0966", "pred": [[2, 3, "negative", 0.9494]], "gold_asc": [["negative", 0.9494]]}
+{"pool_id": "b0967", "pred": [[22, 23, "positive", 0.887]], "gold_asc": [["positive", 0.8195]]}
+{"pool_id": "b0973", "pred": [[3, 4, "positive", 0.892], [13, 14, "positive", 0.885], [15, 16, "positive", 0.826], [16, 17, "positive", 0.8535], [17, 18, "positive", 0.6003]], "gold_asc": [["positive", 0.892], ["positive", 0.6003]]}
+{"pool_id": "b0981", "pred": [[0, 2, "negative", 0.9302]], "gold_asc": [["negative", 0.9302]]}
+{"pool_id": "b0992", "pred": [[2, 3, "positive", 0.8812], [13, 14, "positive", 0.9071]], "gold_asc": [["positive", 0.8812], ["positive", 0.9071]]}
+{"pool_id": "b0997", "pred": [[1, 2, "negative", 0.7511], [2, 3, "negative", 0.9242]], "gold_asc": [["negative", 0.7511], ["negative", 0.9242]]}
+{"pool_id": "b0999", "pred": [[3, 4, "negative", 0.9214]], "gold_asc": []}
+{"pool_id": "b1002", "pred": [], "gold_asc": []}
+{"pool_id": "b1003", "pred": [], "gold_asc": []}
+{"pool_id": "b1007", "pred": [[6, 7, "positive", 0.9159]], "gold_asc": [["positive", 0.9159], ["positive", 0.9281]]}
+{"pool_id": "b1011", "pred": [[3, 4, "positive", 0.8923]], "gold_asc": [["positive", 0.8923]]}
+{"pool_id": "b1014", "pred": [], "gold_asc": []}
+{"pool_id": "b1019", "pred": [[18, 19, "negative", 0.5691]], "gold_asc": [["negative", 0.5691], ["negative", 0.7507]]}
+{"pool_id": "b1020", "pred": [[3, 4, "positive", 0.9335], [5, 6, "positive", 0.9259], [6, 7, "positive", 0.9335], [9, 10, "positive", 0.9234]], "gold_asc": [["positive", 0.9335], ["positive", 0.9259], ["positive", 0.9335]]}
+{"pool_id": "b1023", "pred": [[0, 1, "positive", 0.744]], "gold_asc": [["positive", 0.744]]}
+{"pool_id": "b1030", "pred": [[18, 19, "positive", 0.9126]], "gold_asc": [["positive", 0.9334], ["positive", 0.8884], ["positive", 0.7472], ["positive", 0.9126]]}
+{"pool_id": "b1033", "pred": [[3, 4, "positive", 0.9247]], "gold_asc": [["positive", 0.9247]]}
+{"pool_id": "b1034", "pred": [[0, 1, "negative", 0.6267], [13, 14, "negative", 0.8657], [22, 23, "negative", 0.8158]], "gold_asc": [["negative", 0.6267], ["negative", 0.8657], ["negative", 0.8142], ["negative", 0.6204]]}
+{"pool_id": "b1049", "pred": [[4, 5, "positive", 0.7358]], "gold_asc": [["positive", 0.7358]]}
+{"pool_id": "b1053", "pred": [[0, 2, "positive", 0.8988], [7, 8, "negative", 0.9008]], "gold_asc": [["positive", 0.8988], ["negative", 0.8996]]}
+{"pool_id": "b1054", "pred": [[1, 2, "negative", 0.8207], [14, 17, "negative", 0.8976]], "gold_asc": [["negative", 0.8207], ["negative", 0.8963]]}
+{"pool_id": "b1056", "pred": [[0, 1, "negative", 0.7814]], "gold_asc": [["negative", 0.7814]]}
+{"pool_id": "b1063", "pred": [[1, 2, "negative", 0.8787], [26, 27, "negative", 0.8073]], "gold_asc": [["negative", 0.8787]]}
+{"pool_id": "b1075", "pred": [[0, 1, "negative", 0.4192], [7, 8, "negative", 0.9193]], "gold_asc": [["negative", 0.913], ["negative", 0.9144]]}
+{"pool_id": "b1085", "pred": [[2, 3, "positive", 0.8525]], "gold_asc": []}
+{"pool_id": "b1099", "pred": [], "gold_asc": []}
+{"pool_id": "b1105", "pred": [[2, 3, "positive", 0.9383], [4, 5, "positive", 0.8471], [16, 18, "positive", 0.9234]], "gold_asc": [["positive", 0.9383], ["positive", 0.8471], ["positive", 0.9234]]}
+{"pool_id": "b1110", "pred": [[5, 6, "positive", 0.9417], [8, 9, "positive", 0.9429], [10, 11, "positive", 0.9431]], "gold_asc": [["positive", 0.9429], ["positive", 0.9431], ["positive", 0.9332], ["positive", 0.8747]]}
+{"pool_id": "b1124", "pred": [], "gold_asc": []}
+{"pool_id": "b1139", "pred": [[1, 3, "neutral", 0.6417]], "gold_asc": [["neutral", 0.6417], ["neutral", 0.4985]]}
+{"pool_id": "b1152", "pred": [[2, 3, "negative", 0.9067]], "gold_asc": []}
+{"pool_id": "b1160", "pred": [[4, 5, "negative", 0.8511], [11, 12, "negative", 0.9135], [18, 19, "negative", 0.8628]], "gold_asc": [["negative", 0.8511], ["negative", 0.8935], ["negative", 0.9135], ["negative", 0.8628]]}
+{"pool_id": "b1187", "pred": [[7, 10, "negative", 0.757]], "gold_asc": [["negative", 0.757]]}
+{"pool_id": "b1188", "pred": [[13, 14, "negative", 0.7495]], "gold_asc": [["negative", 0.7495]]}
+{"pool_id": "b1195", "pred": [[14, 16, "positive", 0.9452], [25, 27, "negative", 0.79]], "gold_asc": [["positive", 0.9452]]}
+{"pool_id": "b1212", "pred": [[3, 4, "positive", 0.9329]], "gold_asc": [["positive", 0.9329]]}
+{"pool_id": "b1220", "pred": [[0, 1, "negative", 0.5235]], "gold_asc": [["negative", 0.5235]]}
+{"pool_id": "b1229", "pred": [[0, 1, "positive", 0.9266], [10, 11, "positive", 0.909]], "gold_asc": [["positive", 0.9266]]}
+{"pool_id": "b1232", "pred": [[1, 2, "positive", 0.9523], [8, 9, "positive", 0.9392]], "gold_asc": [["positive", 0.9523], ["positive", 0.9392]]}
+{"pool_id": "b1235", "pred": [[10, 11, "positive", 0.9232], [14, 15, "positive", 0.9211]], "gold_asc": [["positive", 0.7801], ["positive", 0.9232], ["positive", 0.9211], ["positive", 0.7735]]}
+{"pool_id": "b1237", "pred": [[7, 8, "positive", 0.8556], [15, 16, "positive", 0.8877], [19, 20, "positive", 0.9474], [23, 24, "positive", 0.8922], [24, 25, "positive", 0.8877], [25, 26, "positive", 0.9416]], "gold_asc": [["positive", 0.9038], ["positive", 0.9474], ["positive", 0.9416]]}
+{"pool_id": "b1238", "pred": [[0, 1, "positive", 0.9165], [4, 5, "positive", 0.9332], [6, 7, "positive", 0.9162]], "gold_asc": [["positive", 0.9332], ["positive", 0.9191], ["positive", 0.8907]]}
+{"pool_id": "b1239", "pred": [], "gold_asc": []}
+{"pool_id": "b1249", "pred": [[1, 2, "negative", 0.9448], [19, 21, "negative", 0.9136]], "gold_asc": [["negative", 0.9172], ["negative", 0.6149], ["negative", 0.9241]]}
+{"pool_id": "b1253", "pred": [[0, 1, "positive", 0.8669]], "gold_asc": [["positive", 0.8669]]}
+{"pool_id": "b1256", "pred": [[3, 4, "positive", 0.8701], [8, 9, "positive", 0.9064]], "gold_asc": [["positive", 0.8701], ["negative", 0.8376], ["positive", 0.9064]]}
+{"pool_id": "b1269", "pred": [[3, 4, "positive", 0.9561], [8, 9, "positive", 0.9478], [11, 12, "positive", 0.9492], [12, 13, "positive", 0.9281], [13, 14, "positive", 0.947], [17, 18, "positive", 0.9552]], "gold_asc": [["positive", 0.9561], ["positive", 0.9478], ["positive", 0.947], ["positive", 0.9552]]}
+{"pool_id": "b1270", "pred": [[1, 3, "negative", 0.8644]], "gold_asc": [["negative", 0.9166]]}
+{"pool_id": "b1286", "pred": [[0, 1, "positive", 0.9443]], "gold_asc": [["positive", 0.9443]]}
+{"pool_id": "b1293", "pred": [[0, 4, "negative", 0.3857], [14, 15, "positive", 0.9316]], "gold_asc": [["positive", 0.7065], ["positive", 0.9144]]}
+{"pool_id": "b1311", "pred": [[0, 2, "positive", 0.6446], [6, 7, "positive", 0.9171]], "gold_asc": [["positive", 0.6446], ["positive", 0.9171]]}
+{"pool_id": "b1315", "pred": [[1, 2, "positive", 0.9411], [3, 4, "positive", 0.9331]], "gold_asc": [["positive", 0.9385], ["positive", 0.9331]]}
+{"pool_id": "b1335", "pred": [[2, 3, "positive", 0.8454]], "gold_asc": []}
+{"pool_id": "b1336", "pred": [[4, 5, "positive", 0.9531]], "gold_asc": [["positive", 0.9531]]}
+{"pool_id": "b1350", "pred": [[4, 5, "positive", 0.9593], [5, 6, "positive", 0.9556]], "gold_asc": [["positive", 0.9556]]}
+{"pool_id": "b1375", "pred": [[3, 4, "negative", 0.7755]], "gold_asc": [["positive", 0.8623]]}
+{"pool_id": "b1387", "pred": [[13, 14, "negative", 0.7971], [23, 24, "negative", 0.8784]], "gold_asc": []}
+{"pool_id": "b1391", "pred": [], "gold_asc": [["neutral", 0.7724], ["neutral", 0.7325]]}
+{"pool_id": "b1392", "pred": [[3, 4, "positive", 0.9402]], "gold_asc": [["positive", 0.9402]]}
+{"pool_id": "b1393", "pred": [[7, 10, "positive", 0.8856], [11, 12, "positive", 0.9155], [13, 14, "positive", 0.9415]], "gold_asc": [["positive", 0.9374], ["positive", 0.9019], ["positive", 0.9155], ["positive", 0.9415]]}
+{"pool_id": "b1396", "pred": [[0, 2, "negative", 0.8559]], "gold_asc": [["negative", 0.8559]]}
+{"pool_id": "b1400", "pred": [[5, 7, "negative", 0.6276]], "gold_asc": []}
+{"pool_id": "b1409", "pred": [[10, 11, "negative", 0.8743]], "gold_asc": [["negative", 0.5017], ["negative", 0.8727], ["negative", 0.8743]]}
+{"pool_id": "b1410", "pred": [[0, 1, "negative", 0.9069], [7, 8, "negative", 0.91]], "gold_asc": [["negative", 0.91]]}
+{"pool_id": "b1416", "pred": [[2, 3, "negative", 0.9459]], "gold_asc": []}
+{"pool_id": "b1420", "pred": [[7, 8, "negative", 0.8375]], "gold_asc": []}
+{"pool_id": "b1426", "pred": [[0, 2, "neutral", 0.7271], [8, 10, "positive", 0.9419], [11, 12, "positive", 0.9019], [12, 13, "positive", 0.8691]], "gold_asc": [["neutral", 0.7271], ["positive", 0.9419]]}
+{"pool_id": "b1431", "pred": [[0, 1, "positive", 0.9138]], "gold_asc": [["positive", 0.9138], ["positive", 0.9228]]}
+{"pool_id": "b1438", "pred": [[0, 1, "negative", 0.6653]], "gold_asc": [["negative", 0.6653]]}
+{"pool_id": "b1443", "pred": [], "gold_asc": []}
+{"pool_id": "b1452", "pred": [[3, 4, "positive", 0.9006]], "gold_asc": [["positive", 0.9006]]}
+{"pool_id": "b1458", "pred": [[2, 3, "positive", 0.8797], [9, 11, "positive", 0.8715]], "gold_asc": [["positive", 0.8715]]}
+{"pool_id": "b1463", "pred": [[0, 1, "positive", 0.9201], [1, 2, "positive", 0.9195]], "gold_asc": [["positive", 0.9201], ["positive", 0.9195]]}
+{"pool_id": "b1468", "pred": [], "gold_asc": [["negative", 0.9237]]}
+{"pool_id": "b1483", "pred": [], "gold_asc": [["neutral", 0.6096]]}
+{"pool_id": "b1485", "pred": [[0, 1, "positive", 0.5163], [10, 12, "negative", 0.8663]], "gold_asc": [["positive", 0.5163], ["negative", 0.8663]]}
+{"pool_id": "b1488", "pred": [[9, 10, "negative", 0.7658], [19, 21, "positive", 0.897], [22, 23, "positive", 0.9001]], "gold_asc": [["positive", 0.9041], ["positive", 0.9155]]}
+{"pool_id": "b1496", "pred": [[4, 5, "negative", 0.9251]], "gold_asc": [["negative", 0.9251]]}
+{"pool_id": "b1497", "pred": [[0, 1, "positive", 0.9114]], "gold_asc": [["positive", 0.9114]]}
+{"pool_id": "b1502", "pred": [[2, 4, "positive", 0.911]], "gold_asc": [["positive", 0.911]]}
+{"pool_id": "b1506", "pred": [], "gold_asc": [["negative", 0.804]]}
+{"pool_id": "b1509", "pred": [[12, 13, "positive", 0.9516], [16, 17, "positive", 0.927]], "gold_asc": [["positive", 0.9411], ["positive", 0.9516], ["positive", 0.927]]}
+{"pool_id": "b1510", "pred": [[0, 1, "positive", 0.8757], [4, 5, "negative", 0.9271]], "gold_asc": [["positive", 0.8757], ["negative", 0.9271], ["negative", 0.7288]]}
+{"pool_id": "b1522", "pred": [], "gold_asc": [["positive", 0.8851]]}
+{"pool_id": "b1528", "pred": [[2, 3, "positive", 0.9413]], "gold_asc": [["positive", 0.9413]]}
+{"pool_id": "b1532", "pred": [[1, 3, "negative", 0.912]], "gold_asc": [["negative", 0.912]]}
+{"pool_id": "b1533", "pred": [[8, 9, "positive", 0.9463], [15, 16, "positive", 0.9484]], "gold_asc": [["positive", 0.9463]]}
+{"pool_id": "b1539", "pred": [], "gold_asc": []}
+{"pool_id": "b1542", "pred": [[14, 15, "positive", 0.8819], [15, 16, "positive", 0.892], [29, 31, "positive", 0.9337], [33, 34, "positive", 0.9229]], "gold_asc": [["positive", 0.892], ["positive", 0.9337], ["positive", 0.8995], ["positive", 0.904]]}
+{"pool_id": "b1547", "pred": [[3, 4, "positive", 0.9202]], "gold_asc": [["positive", 0.9202]]}
+{"pool_id": "b1548", "pred": [[3, 4, "positive", 0.6087], [5, 7, "positive", 0.8656], [8, 10, "positive", 0.8608]], "gold_asc": [["positive", 0.8656], ["positive", 0.8608], ["negative", 0.6001]]}
+{"pool_id": "b1558", "pred": [], "gold_asc": []}
+{"pool_id": "b1566", "pred": [[5, 6, "positive", 0.8749], [26, 27, "negative", 0.8046], [32, 33, "negative", 0.88]], "gold_asc": [["positive", 0.8749], ["negative", 0.8968]]}
+{"pool_id": "b1571", "pred": [], "gold_asc": [["positive", 0.8857]]}
+{"pool_id": "b1578", "pred": [], "gold_asc": [["neutral", 0.5401]]}
+{"pool_id": "b1586", "pred": [[0, 1, "negative", 0.5353], [2, 3, "negative", 0.9018]], "gold_asc": [["negative", 0.5353], ["negative", 0.9018], ["negative", 0.941]]}
+{"pool_id": "b1588", "pred": [], "gold_asc": [["positive", 0.4957]]}
+{"pool_id": "b1595", "pred": [[3, 4, "negative", 0.476]], "gold_asc": [["negative", 0.476]]}
+{"pool_id": "b1602", "pred": [[9, 10, "positive", 0.7576]], "gold_asc": [["positive", 0.9133], ["positive", 0.6308]]}
+{"pool_id": "b1627", "pred": [[0, 1, "positive", 0.9389], [7, 8, "positive", 0.9449], [12, 13, "positive", 0.9319]], "gold_asc": [["positive", 0.9389], ["positive", 0.9449], ["positive", 0.9319]]}
+{"pool_id": "b1629", "pred": [], "gold_asc": []}
+{"pool_id": "b1633", "pred": [[0, 1, "negative", 0.5916]], "gold_asc": [["negative", 0.5916]]}
+{"pool_id": "b1640", "pred": [], "gold_asc": []}
+{"pool_id": "b1642", "pred": [[8, 9, "negative", 0.9396]], "gold_asc": [["positive", 0.8961], ["negative", 0.9396]]}
+{"pool_id": "b1645", "pred": [[0, 2, "negative", 0.9304]], "gold_asc": [["negative", 0.9304]]}
+{"pool_id": "b1650", "pred": [[5, 7, "positive", 0.9041], [13, 14, "positive", 0.914], [17, 18, "positive", 0.9099], [22, 23, "positive", 0.7691], [23, 24, "positive", 0.7691], [24, 25, "positive", 0.7691], [36, 37, "positive", 0.7957]], "gold_asc": [["positive", 0.914], ["positive", 0.9099], ["positive", 0.8815]]}
+{"pool_id": "b1654", "pred": [[3, 4, "negative", 0.4244]], "gold_asc": []}
+{"pool_id": "b1659", "pred": [[2, 3, "negative", 0.8539]], "gold_asc": [["negative", 0.8539]]}
+{"pool_id": "b1660", "pred": [], "gold_asc": []}
+{"pool_id": "b1669", "pred": [[0, 1, "positive", 0.9576], [6, 7, "positive", 0.9405]], "gold_asc": [["positive", 0.9576], ["positive", 0.9405]]}
+{"pool_id": "b1683", "pred": [[0, 2, "positive", 0.924]], "gold_asc": [["positive", 0.924]]}
+{"pool_id": "b1731", "pred": [[2, 6, "positive", 0.6399], [12, 13, "positive", 0.8931], [13, 15, "positive", 0.8975]], "gold_asc": [["positive", 0.8305]]}
+{"pool_id": "b1743", "pred": [], "gold_asc": []}
+{"pool_id": "b1759", "pred": [[4, 5, "positive", 0.5303]], "gold_asc": [["negative", 0.8373]]}
+{"pool_id": "b1763", "pred": [[3, 6, "negative", 0.9336]], "gold_asc": [["negative", 0.9336]]}
+{"pool_id": "b1766", "pred": [[0, 1, "positive", 0.8997]], "gold_asc": [["positive", 0.8997], ["positive", 0.9052], ["negative", 0.7008]]}
+{"pool_id": "b1767", "pred": [[10, 11, "positive", 0.4288], [13, 14, "negative", 0.7752]], "gold_asc": [["positive", 0.9133], ["positive", 0.4288], ["negative", 0.7752]]}
+{"pool_id": "b1768", "pred": [[0, 1, "positive", 0.8939], [3, 4, "negative", 0.8401]], "gold_asc": [["positive", 0.8939], ["negative", 0.8401]]}
+{"pool_id": "b1772", "pred": [[0, 2, "negative", 0.7479], [5, 6, "positive", 0.8215]], "gold_asc": [["negative", 0.8036], ["positive", 0.8215]]}
+{"pool_id": "b1789", "pred": [[0, 1, "negative", 0.8592]], "gold_asc": [["negative", 0.8592]]}
+{"pool_id": "b1791", "pred": [], "gold_asc": []}
+{"pool_id": "b1794", "pred": [[4, 7, "positive", 0.9224]], "gold_asc": [["positive", 0.9224]]}
+{"pool_id": "b1804", "pred": [[18, 19, "positive", 0.4506], [22, 23, "positive", 0.534]], "gold_asc": [["positive", 0.8616], ["positive", 0.7521], ["positive", 0.534], ["positive", 0.7657]]}
+{"pool_id": "b1808", "pred": [[0, 1, "positive", 0.8088], [12, 13, "negative", 0.4216]], "gold_asc": [["negative", 0.8556]]}
+{"pool_id": "b1809", "pred": [[10, 11, "positive", 0.8923]], "gold_asc": [["positive", 0.8923]]}
+{"pool_id": "b1818", "pred": [[1, 2, "positive", 0.8942]], "gold_asc": [["positive", 0.8942]]}
+{"pool_id": "b1822", "pred": [[0, 1, "positive", 0.9108]], "gold_asc": [["positive", 0.9108]]}
+{"pool_id": "b1838", "pred": [[2, 3, "negative", 0.9547]], "gold_asc": [["negative", 0.9547]]}
+{"pool_id": "b1851", "pred": [[0, 1, "negative", 0.7926], [25, 26, "positive", 0.8951]], "gold_asc": [["negative", 0.7926], ["positive", 0.8951]]}
+{"pool_id": "b1869", "pred": [[2, 3, "negative", 0.6526]], "gold_asc": []}
+{"pool_id": "b1876", "pred": [[7, 8, "negative", 0.8131], [13, 14, "negative", 0.7142]], "gold_asc": [["negative", 0.8131], ["negative", 0.7142]]}
+{"pool_id": "b1883", "pred": [[0, 1, "positive", 0.9212]], "gold_asc": [["positive", 0.9212]]}
+{"pool_id": "b1887", "pred": [[11, 12, "positive", 0.6398]], "gold_asc": []}
+{"pool_id": "b1891", "pred": [[4, 7, "neutral", 0.4836]], "gold_asc": [["neutral", 0.4836]]}
+{"pool_id": "b1915", "pred": [[2, 4, "positive", 0.9297]], "gold_asc": [["positive", 0.9297]]}
+{"pool_id": "b1917", "pred": [[11, 13, "negative", 0.8318]], "gold_asc": [["negative", 0.8318]]}
+{"pool_id": "b1924", "pred": [], "gold_asc": [["negative", 0.6099]]}
+{"pool_id": "b1935", "pred": [[15, 17, "negative", 0.8859], [33, 34, "negative", 0.8808]], "gold_asc": [["negative", 0.8994], ["negative", 0.883], ["negative", 0.824]]}
+{"pool_id": "b1942", "pred": [[2, 4, "negative", 0.9258]], "gold_asc": [["negative", 0.9258]]}
+{"pool_id": "b1950", "pred": [[2, 3, "positive", 0.9258], [7, 8, "positive", 0.9272]], "gold_asc": [["positive", 0.9258], ["positive", 0.9215]]}
+{"pool_id": "b1967", "pred": [[0, 2, "positive", 0.9207], [12, 13, "negative", 0.8526]], "gold_asc": [["positive", 0.9207], ["negative", 0.8597]]}
+{"pool_id": "b1972", "pred": [], "gold_asc": []}
+{"pool_id": "b1973", "pred": [[3, 4, "positive", 0.9037], [8, 9, "negative", 0.8994], [15, 16, "positive", 0.9249]], "gold_asc": [["positive", 0.9037], ["negative", 0.892], ["positive", 0.9249]]}
+{"pool_id": "b1979", "pred": [[14, 15, "positive", 0.6322]], "gold_asc": []}
+{"pool_id": "b1994", "pred": [[22, 23, "positive", 0.9104], [24, 25, "positive", 0.8356], [25, 26, "positive", 0.9461]], "gold_asc": [["positive", 0.7426], ["positive", 0.9461]]}
+{"pool_id": "b2002", "pred": [[0, 1, "positive", 0.9267]], "gold_asc": [["positive", 0.9267]]}
+{"pool_id": "b2007", "pred": [[3, 4, "positive", 0.9359], [5, 6, "positive", 0.9212]], "gold_asc": [["positive", 0.9359], ["positive", 0.9212]]}
+{"pool_id": "b2014", "pred": [[1, 2, "negative", 0.6054], [3, 4, "neutral", 0.5264]], "gold_asc": []}
+{"pool_id": "b2031", "pred": [[8, 9, "positive", 0.8019]], "gold_asc": [["negative", 0.8536], ["positive", 0.8019], ["negative", 0.902]]}
+{"pool_id": "b2051", "pred": [[4, 5, "positive", 0.9397]], "gold_asc": [["positive", 0.9397]]}
+{"pool_id": "b2068", "pred": [[0, 1, "positive", 0.8575], [6, 7, "negative", 0.595]], "gold_asc": [["positive", 0.8575], ["negative", 0.595]]}
+{"pool_id": "b2073", "pred": [[3, 4, "positive", 0.9343]], "gold_asc": [["positive", 0.9343]]}
+{"pool_id": "b2083", "pred": [[0, 2, "positive", 0.9504], [4, 5, "positive", 0.9523]], "gold_asc": [["positive", 0.9538], ["positive", 0.9523]]}
+{"pool_id": "b2086", "pred": [[0, 1, "positive", 0.9233], [16, 17, "positive", 0.9219]], "gold_asc": [["positive", 0.9233], ["positive", 0.9219]]}
+{"pool_id": "b2103", "pred": [], "gold_asc": [["negative", 0.5948]]}
+{"pool_id": "b2113", "pred": [], "gold_asc": [["neutral", 0.7036]]}
+{"pool_id": "b2118", "pred": [[5, 6, "positive", 0.9041], [26, 27, "positive", 0.9175]], "gold_asc": [["positive", 0.9041], ["positive", 0.792], ["positive", 0.9175], ["positive", 0.9285]]}
+{"pool_id": "b2120", "pred": [[6, 7, "negative", 0.8189]], "gold_asc": [["negative", 0.8189]]}
+{"pool_id": "b2121", "pred": [[4, 5, "positive", 0.9184]], "gold_asc": [["positive", 0.9184]]}
+{"pool_id": "b2126", "pred": [], "gold_asc": [["negative", 0.5337], ["negative", 0.8036]]}
+{"pool_id": "b2128", "pred": [[0, 1, "positive", 0.9154]], "gold_asc": [["positive", 0.9154]]}
+{"pool_id": "b2138", "pred": [[4, 6, "positive", 0.9201], [8, 9, "positive", 0.8624], [12, 13, "positive", 0.8747], [14, 15, "positive", 0.8889], [26, 27, "negative", 0.8928]], "gold_asc": [["positive", 0.8217], ["positive", 0.9201], ["positive", 0.8624], ["positive", 0.8747], ["positive", 0.8889], ["negative", 0.8928]]}
+{"pool_id": "b2140", "pred": [[2, 3, "positive", 0.9162]], "gold_asc": [["positive", 0.9162]]}
+{"pool_id": "b2150", "pred": [[4, 6, "positive", 0.8598], [33, 34, "negative", 0.4512]], "gold_asc": [["positive", 0.472], ["negative", 0.4512], ["negative", 0.5441], ["positive", 0.8965]]}
+{"pool_id": "b2158", "pred": [], "gold_asc": [["positive", 0.7608]]}
+{"pool_id": "b2161", "pred": [[0, 1, "neutral", 0.467], [5, 6, "neutral", 0.5431]], "gold_asc": [["neutral", 0.467], ["neutral", 0.5431]]}
+{"pool_id": "b2162", "pred": [[10, 12, "negative", 0.7057], [13, 14, "negative", 0.7432]], "gold_asc": [["negative", 0.5279], ["negative", 0.7432]]}
+{"pool_id": "b2203", "pred": [], "gold_asc": [["negative", 0.5352]]}
+{"pool_id": "b2213", "pred": [[9, 10, "negative", 0.933]], "gold_asc": [["negative", 0.9395], ["negative", 0.9265]]}
+{"pool_id": "b2231", "pred": [[3, 4, "negative", 0.8807]], "gold_asc": [["negative", 0.8807]]}
+{"pool_id": "b2234", "pred": [[12, 13, "positive", 0.9235]], "gold_asc": [["positive", 0.9235]]}
+{"pool_id": "b2246", "pred": [[0, 1, "positive", 0.6198], [3, 4, "neutral", 0.7891]], "gold_asc": [["positive", 0.6198]]}
+{"pool_id": "b2255", "pred": [[7, 8, "positive", 0.9457]], "gold_asc": [["positive", 0.8959], ["positive", 0.9457]]}
+{"pool_id": "b2261", "pred": [[4, 5, "positive", 0.904], [8, 9, "positive", 0.9505]], "gold_asc": [["positive", 0.904], ["positive", 0.9505]]}
+{"pool_id": "b2265", "pred": [[7, 8, "negative", 0.8201]], "gold_asc": [["positive", 0.8686], ["negative", 0.8201]]}
+{"pool_id": "b2268", "pred": [[5, 6, "positive", 0.9345]], "gold_asc": [["positive", 0.9308], ["positive", 0.9345]]}
+{"pool_id": "b2270", "pred": [[0, 1, "positive", 0.9354], [3, 4, "positive", 0.9274], [8, 9, "negative", 0.8456], [10, 11, "negative", 0.7874]], "gold_asc": [["positive", 0.9354], ["positive", 0.9274], ["negative", 0.8456]]}
+{"pool_id": "b2274", "pred": [], "gold_asc": []}
+{"pool_id": "b2276", "pred": [[0, 1, "positive", 0.7138]], "gold_asc": [["positive", 0.7138], ["negative", 0.8651]]}
+{"pool_id": "b2277", "pred": [], "gold_asc": []}
+{"pool_id": "b2298", "pred": [[0, 1, "positive", 0.9264]], "gold_asc": [["positive", 0.9264], ["negative", 0.7897]]}
+{"pool_id": "b2314", "pred": [[0, 1, "positive", 0.7024], [7, 8, "negative", 0.9326], [10, 11, "neutral", 0.4745]], "gold_asc": [["positive", 0.887], ["negative", 0.918], ["neutral", 0.4745]]}
+{"pool_id": "b2325", "pred": [[3, 4, "positive", 0.9184], [17, 18, "positive", 0.8582], [18, 20, "positive", 0.8475]], "gold_asc": [["positive", 0.9184], ["positive", 0.8475]]}
+{"pool_id": "b2332", "pred": [[0, 1, "positive", 0.8604], [15, 16, "neutral", 0.4], [19, 20, "negative", 0.4878]], "gold_asc": [["positive", 0.8604]]}
+{"pool_id": "b2335", "pred": [], "gold_asc": [["positive", 0.8789]]}
+{"pool_id": "b2340", "pred": [], "gold_asc": [["positive", 0.9465]]}
+{"pool_id": "b2343", "pred": [[0, 1, "negative", 0.8806]], "gold_asc": []}
+{"pool_id": "b2345", "pred": [[4, 5, "negative", 0.9538]], "gold_asc": [["negative", 0.9538]]}
+{"pool_id": "b2357", "pred": [[0, 1, "positive", 0.912], [9, 11, "negative", 0.7641], [15, 19, "positive", 0.7265], [20, 21, "positive", 0.7117], [21, 22, "positive", 0.7886], [22, 23, "positive", 0.9028]], "gold_asc": [["positive", 0.912], ["negative", 0.7641], ["positive", 0.9028]]}
+{"pool_id": "b2366", "pred": [[0, 1, "positive", 0.9277], [2, 4, "positive", 0.8895]], "gold_asc": [["positive", 0.9277], ["positive", 0.9231]]}
+{"pool_id": "b2370", "pred": [[1, 2, "positive", 0.9069], [4, 5, "positive", 0.8776]], "gold_asc": [["positive", 0.9069], ["positive", 0.8776], ["negative", 0.7426], ["negative", 0.6258]]}
+{"pool_id": "b2382", "pred": [[2, 3, "positive", 0.864]], "gold_asc": [["positive", 0.864]]}
+{"pool_id": "b2385", "pred": [[0, 1, "positive", 0.7003]], "gold_asc": [["positive", 0.7003], ["negative", 0.9199]]}
+{"pool_id": "b2386", "pred": [[2, 3, "positive", 0.948], [4, 5, "positive", 0.9449]], "gold_asc": [["positive", 0.9536], ["positive", 0.9483]]}
+{"pool_id": "b2397", "pred": [[2, 3, "negative", 0.9203], [4, 5, "negative", 0.8985]], "gold_asc": [["negative", 0.9203], ["negative", 0.9201]]}
+{"pool_id": "b2399", "pred": [], "gold_asc": []}
+{"pool_id": "b2409", "pred": [], "gold_asc": []}
+{"pool_id": "b2414", "pred": [], "gold_asc": []}
+{"pool_id": "b2417", "pred": [[0, 1, "positive", 0.9474], [2, 3, "positive", 0.9346]], "gold_asc": [["positive", 0.9474], ["positive", 0.9346]]}
+{"pool_id": "b2418", "pred": [[0, 1, "negative", 0.4193], [13, 14, "negative", 0.8933], [18, 19, "negative", 0.9044]], "gold_asc": [["negative", 0.4193], ["negative", 0.9231]]}
+{"pool_id": "b2419", "pred": [[2, 3, "neutral", 0.4876]], "gold_asc": [["neutral", 0.4876]]}
+{"pool_id": "b2427", "pred": [], "gold_asc": [["positive", 0.8621], ["positive", 0.8279]]}
+{"pool_id": "b2432", "pred": [[0, 1, "positive", 0.9394], [8, 9, "positive", 0.9256]], "gold_asc": [["positive", 0.9394], ["positive", 0.9256], ["positive", 0.924]]}
+{"pool_id": "b2446", "pred": [[0, 1, "positive", 0.7128]], "gold_asc": []}
+{"pool_id": "b2447", "pred": [[2, 3, "positive", 0.9116]], "gold_asc": [["positive", 0.9116]]}
+{"pool_id": "b2456", "pred": [[0, 1, "negative", 0.643], [3, 4, "positive", 0.8764], [17, 18, "positive", 0.912], [22, 23, "positive", 0.9434], [28, 29, "positive", 0.9335]], "gold_asc": [["negative", 0.643], ["positive", 0.6198], ["positive", 0.912], ["positive", 0.9434], ["positive", 0.9335]]}
+{"pool_id": "b2458", "pred": [[0, 1, "positive", 0.5099]], "gold_asc": [["positive", 0.5099]]}
+{"pool_id": "b2460", "pred": [[0, 1, "negative", 0.685], [8, 9, "positive", 0.9137]], "gold_asc": [["negative", 0.685], ["positive", 0.9137]]}
+{"pool_id": "b2482", "pred": [[0, 1, "positive", 0.9191]], "gold_asc": [["positive", 0.9191]]}
+{"pool_id": "b2488", "pred": [], "gold_asc": []}
+{"pool_id": "b2498", "pred": [[0, 1, "positive", 0.9482]], "gold_asc": [["positive", 0.9482]]}
+{"pool_id": "b2502", "pred": [[2, 3, "negative", 0.8188]], "gold_asc": [["negative", 0.8283]]}
+{"pool_id": "b2504", "pred": [[5, 6, "positive", 0.9441]], "gold_asc": [["positive", 0.9441]]}
+{"pool_id": "b2506", "pred": [], "gold_asc": [["negative", 0.9001], ["neutral", 0.5072]]}
+{"pool_id": "b2510", "pred": [[1, 2, "negative", 0.885], [5, 6, "negative", 0.8965], [9, 10, "negative", 0.8577]], "gold_asc": [["negative", 0.8531], ["negative", 0.8577]]}
+{"pool_id": "b2516", "pred": [[0, 1, "negative", 0.8178]], "gold_asc": [["negative", 0.8178]]}
+{"pool_id": "b2519", "pred": [], "gold_asc": []}
+{"pool_id": "b2521", "pred": [[0, 1, "positive", 0.8985]], "gold_asc": [["positive", 0.8985], ["negative", 0.9017]]}
+{"pool_id": "b2523", "pred": [[11, 12, "positive", 0.9423], [14, 15, "positive", 0.9475]], "gold_asc": [["positive", 0.9423], ["positive", 0.9475]]}
+{"pool_id": "b2535", "pred": [[0, 1, "positive", 0.9233], [4, 5, "negative", 0.703]], "gold_asc": [["positive", 0.9233], ["positive", 0.9295], ["negative", 0.703]]}
+{"pool_id": "b2542", "pred": [[7, 9, "negative", 0.9038]], "gold_asc": [["negative", 0.9147], ["negative", 0.9038]]}
+{"pool_id": "b2544", "pred": [[2, 3, "negative", 0.8633]], "gold_asc": []}
+{"pool_id": "b2546", "pred": [[6, 7, "negative", 0.8857]], "gold_asc": []}
+{"pool_id": "b2548", "pred": [[2, 4, "negative", 0.8144]], "gold_asc": [["negative", 0.8032]]}
+{"pool_id": "b2551", "pred": [[2, 3, "positive", 0.9183]], "gold_asc": [["positive", 0.9183]]}
+{"pool_id": "b2553", "pred": [[9, 10, "negative", 0.9141]], "gold_asc": [["negative", 0.9192]]}
+{"pool_id": "b2564", "pred": [[3, 4, "negative", 0.8531], [13, 15, "positive", 0.9301], [16, 17, "positive", 0.9253]], "gold_asc": [["negative", 0.8531], ["positive", 0.9249], ["positive", 0.9301], ["positive", 0.9253]]}
+{"pool_id": "b2578", "pred": [[8, 10, "positive", 0.8697]], "gold_asc": [["positive", 0.856], ["positive", 0.8839]]}
+{"pool_id": "b2591", "pred": [[0, 1, "negative", 0.8564]], "gold_asc": [["negative", 0.8237], ["negative", 0.9292]]}
+{"pool_id": "b2592", "pred": [[4, 5, "positive", 0.9178], [6, 7, "positive", 0.9164]], "gold_asc": [["positive", 0.9178], ["positive", 0.9225]]}
+{"pool_id": "b2595", "pred": [[6, 7, "positive", 0.9246]], "gold_asc": [["positive", 0.9246]]}
+{"pool_id": "b2601", "pred": [[1, 4, "negative", 0.489]], "gold_asc": [["negative", 0.489], ["positive", 0.5789]]}
+{"pool_id": "b2612", "pred": [], "gold_asc": [["positive", 0.8782]]}
+{"pool_id": "b2629", "pred": [[3, 4, "positive", 0.9394], [7, 8, "positive", 0.9575]], "gold_asc": [["positive", 0.9394], ["positive", 0.9575]]}
+{"pool_id": "b2633", "pred": [], "gold_asc": []}
+{"pool_id": "b2639", "pred": [[2, 3, "negative", 0.8262], [6, 7, "negative", 0.5306], [20, 21, "negative", 0.8275]], "gold_asc": [["negative", 0.8262], ["positive", 0.6043], ["negative", 0.8275]]}
+{"pool_id": "b2645", "pred": [[1, 2, "positive", 0.502], [3, 4, "neutral", 0.7155], [7, 10, "neutral", 0.455]], "gold_asc": [["positive", 0.502], ["neutral", 0.7155], ["neutral", 0.455]]}
+{"pool_id": "b2650", "pred": [[0, 1, "positive", 0.9193]], "gold_asc": [["positive", 0.9193], ["neutral", 0.4204]]}
+{"pool_id": "b2656", "pred": [[0, 2, "positive", 0.9341]], "gold_asc": [["positive", 0.9341], ["negative", 0.7292]]}
+{"pool_id": "b2674", "pred": [], "gold_asc": []}
+{"pool_id": "b2679", "pred": [[5, 6, "negative", 0.9093]], "gold_asc": [["negative", 0.9093]]}
+{"pool_id": "b2683", "pred": [[0, 1, "negative", 0.7919]], "gold_asc": [["negative", 0.8915]]}
+{"pool_id": "b2684", "pred": [[5, 6, "positive", 0.9166], [11, 12, "negative", 0.9189]], "gold_asc": [["positive", 0.9166], ["negative", 0.9189]]}
+{"pool_id": "b2702", "pred": [[0, 1, "positive", 0.949], [1, 2, "positive", 0.9356], [15, 16, "positive", 0.9208]], "gold_asc": [["positive", 0.949], ["positive", 0.9208]]}
+{"pool_id": "b2709", "pred": [[3, 4, "negative", 0.549]], "gold_asc": [["negative", 0.549]]}
+{"pool_id": "b2714", "pred": [[6, 7, "negative", 0.8775]], "gold_asc": [["negative", 0.8775]]}
+{"pool_id": "b2719", "pred": [[1, 2, "negative", 0.9134]], "gold_asc": [["negative", 0.9134]]}
+{"pool_id": "b2725", "pred": [[4, 5, "positive", 0.9003], [9, 10, "positive", 0.9403], [14, 16, "positive", 0.9107]], "gold_asc": [["positive", 0.937], ["positive", 0.9003], ["positive", 0.9107]]}
+{"pool_id": "b2726", "pred": [], "gold_asc": [["negative", 0.681]]}
+{"pool_id": "b2730", "pred": [[9, 10, "positive", 0.8892]], "gold_asc": [["positive", 0.8892]]}
+{"pool_id": "b2740", "pred": [[1, 2, "positive", 0.7545], [10, 11, "positive", 0.6452]], "gold_asc": [["positive", 0.7545]]}
+{"pool_id": "b2742", "pred": [[0, 2, "positive", 0.8601], [8, 9, "neutral", 0.5722]], "gold_asc": [["positive", 0.8984], ["neutral", 0.5722]]}
+{"pool_id": "b2744", "pred": [], "gold_asc": []}
+{"pool_id": "b2746", "pred": [], "gold_asc": []}
+{"pool_id": "b2754", "pred": [], "gold_asc": []}
+{"pool_id": "b2763", "pred": [[1, 2, "positive", 0.8885]], "gold_asc": [["positive", 0.9534]]}
+{"pool_id": "b2766", "pred": [[4, 5, "positive", 0.9184]], "gold_asc": [["positive", 0.9184]]}
+{"pool_id": "b2768", "pred": [[0, 1, "neutral", 0.5757]], "gold_asc": [["neutral", 0.5757]]}
+{"pool_id": "b2778", "pred": [], "gold_asc": []}
+{"pool_id": "b2780", "pred": [[5, 7, "negative", 0.7866]], "gold_asc": [["negative", 0.7866]]}
+{"pool_id": "b2786", "pred": [[5, 6, "positive", 0.8732], [7, 8, "positive", 0.9191]], "gold_asc": [["positive", 0.9267], ["positive", 0.9168], ["positive", 0.7556]]}
+{"pool_id": "b2790", "pred": [[5, 6, "positive", 0.9048], [6, 7, "positive", 0.9053]], "gold_asc": [["negative", 0.8743], ["positive", 0.9048], ["positive", 0.9053]]}
+{"pool_id": "b2793", "pred": [], "gold_asc": []}
+{"pool_id": "b2811", "pred": [], "gold_asc": []}
+{"pool_id": "b2815", "pred": [[2, 3, "positive", 0.9516], [4, 5, "positive", 0.9492], [7, 9, "positive", 0.9399], [18, 19, "positive", 0.9423]], "gold_asc": [["positive", 0.9516], ["positive", 0.9492], ["positive", 0.9399], ["positive", 0.9423]]}
+{"pool_id": "b2828", "pred": [[3, 4, "positive", 0.9557], [8, 9, "positive", 0.957], [9, 10, "positive", 0.9524], [13, 14, "positive", 0.9424]], "gold_asc": [["positive", 0.9557], ["positive", 0.957], ["positive", 0.9524], ["positive", 0.9424]]}
+{"pool_id": "b2830", "pred": [[5, 6, "negative", 0.4715]], "gold_asc": [["positive", 0.7846]]}
+{"pool_id": "b2834", "pred": [[5, 6, "negative", 0.6627]], "gold_asc": [["negative", 0.6627]]}
+{"pool_id": "b2846", "pred": [[0, 1, "negative", 0.4896], [4, 5, "negative", 0.5437], [11, 12, "positive", 0.8288], [15, 16, "positive", 0.9096]], "gold_asc": [["negative", 0.4896], ["negative", 0.5437], ["positive", 0.8288], ["positive", 0.9096], ["positive", 0.8507]]}
+{"pool_id": "b2848", "pred": [[2, 3, "negative", 0.8748]], "gold_asc": [["negative", 0.8748]]}
+{"pool_id": "b2851", "pred": [[0, 1, "positive", 0.8934], [6, 7, "negative", 0.6177], [23, 24, "negative", 0.8482]], "gold_asc": [["positive", 0.8934], ["negative", 0.6177], ["positive", 0.9174], ["positive", 0.9086], ["positive", 0.8902], ["negative", 0.8482]]}
+{"pool_id": "b2871", "pred": [[13, 14, "positive", 0.8573], [27, 28, "positive", 0.9137]], "gold_asc": [["positive", 0.9137]]}
+{"pool_id": "b2878", "pred": [[1, 3, "positive", 0.9331]], "gold_asc": [["positive", 0.9331]]}
+{"pool_id": "b2881", "pred": [[2, 4, "positive", 0.9475]], "gold_asc": [["positive", 0.9475]]}
+{"pool_id": "b2884", "pred": [[2, 3, "positive", 0.9437]], "gold_asc": [["positive", 0.9437]]}
+{"pool_id": "b2888", "pred": [[2, 4, "positive", 0.8776], [16, 17, "positive", 0.913]], "gold_asc": [["positive", 0.8776], ["positive", 0.859], ["positive", 0.913], ["positive", 0.9064]]}
+{"pool_id": "b2894", "pred": [], "gold_asc": [["positive", 0.8992]]}
+{"pool_id": "b2898", "pred": [], "gold_asc": []}
+{"pool_id": "b2906", "pred": [[0, 1, "positive", 0.901], [4, 5, "positive", 0.7934]], "gold_asc": [["positive", 0.901]]}
+{"pool_id": "b2915", "pred": [[0, 1, "positive", 0.9385], [7, 8, "positive", 0.9312], [10, 11, "positive", 0.9142], [14, 15, "neutral", 0.4531], [20, 21, "positive", 0.638]], "gold_asc": [["positive", 0.9385], ["positive", 0.9312], ["positive", 0.9024]]}
+{"pool_id": "b2923", "pred": [[9, 10, "negative", 0.9268], [15, 16, "negative", 0.9093]], "gold_asc": [["negative", 0.7498], ["negative", 0.9268], ["negative", 0.9093]]}
+{"pool_id": "b2927", "pred": [[5, 6, "negative", 0.9277]], "gold_asc": []}
+{"pool_id": "b2929", "pred": [[1, 2, "negative", 0.9211]], "gold_asc": [["negative", 0.9211], ["negative", 0.9307]]}
+{"pool_id": "b2935", "pred": [[9, 10, "neutral", 0.5875]], "gold_asc": [["neutral", 0.5875]]}
+{"pool_id": "b2942", "pred": [[0, 1, "negative", 0.9428]], "gold_asc": [["negative", 0.9428]]}
+{"pool_id": "b2953", "pred": [], "gold_asc": [["neutral", 0.7132]]}
+{"pool_id": "b2960", "pred": [[2, 3, "negative", 0.8873]], "gold_asc": []}
+{"pool_id": "b2976", "pred": [], "gold_asc": []}
+{"pool_id": "b2983", "pred": [[2, 3, "positive", 0.9421], [5, 10, "positive", 0.9437], [15, 16, "positive", 0.9282]], "gold_asc": [["positive", 0.9421], ["positive", 0.9282]]}
+{"pool_id": "b2998", "pred": [[3, 6, "positive", 0.9442], [6, 7, "positive", 0.9307], [9, 10, "positive", 0.9575]], "gold_asc": [["positive", 0.9307], ["positive", 0.9575]]}
+{"pool_id": "b2999", "pred": [[3, 4, "positive", 0.9467]], "gold_asc": [["positive", 0.9467]]}
+{"pool_id": "b3006", "pred": [[0, 2, "positive", 0.8785], [11, 13, "positive", 0.9035], [16, 17, "negative", 0.6299], [28, 30, "positive", 0.9184]], "gold_asc": [["positive", 0.8785], ["positive", 0.9375], ["negative", 0.6299], ["positive", 0.9184]]}
+{"pool_id": "b3011", "pred": [[0, 1, "positive", 0.9285], [4, 5, "negative", 0.8142]], "gold_asc": [["positive", 0.9285], ["negative", 0.8142]]}
+{"pool_id": "b3026", "pred": [[0, 1, "positive", 0.8434], [6, 7, "positive", 0.9098], [7, 8, "positive", 0.8844], [8, 9, "positive", 0.6854], [9, 10, "positive", 0.9011], [17, 18, "negative", 0.926]], "gold_asc": [["positive", 0.9011], ["negative", 0.926], ["negative", 0.9272], ["positive", 0.6993]]}
+{"pool_id": "b3035", "pred": [], "gold_asc": []}
+{"pool_id": "b3050", "pred": [[5, 6, "positive", 0.9538], [8, 9, "positive", 0.9445], [9, 10, "positive", 0.9348], [10, 13, "positive", 0.9524]], "gold_asc": [["positive", 0.9538], ["positive", 0.9445], ["positive", 0.9524]]}
+{"pool_id": "b3051", "pred": [[1, 2, "positive", 0.9458]], "gold_asc": [["positive", 0.9458]]}
+{"pool_id": "b3056", "pred": [[1, 2, "positive", 0.925], [6, 8, "positive", 0.9434]], "gold_asc": [["positive", 0.925], ["positive", 0.9402], ["positive", 0.9364]]}
+{"pool_id": "b3060", "pred": [], "gold_asc": []}
+{"pool_id": "b3063", "pred": [[1, 2, "neutral", 0.618]], "gold_asc": [["neutral", 0.706]]}
+{"pool_id": "b3073", "pred": [[6, 7, "negative", 0.8879], [8, 9, "negative", 0.4935], [10, 11, "negative", 0.7961], [19, 20, "positive", 0.908], [20, 21, "negative", 0.4935], [21, 22, "negative", 0.4799]], "gold_asc": [["negative", 0.8879], ["positive", 0.881], ["negative", 0.4799]]}
+{"pool_id": "b3075", "pred": [[12, 13, "negative", 0.7167]], "gold_asc": [["negative", 0.7167]]}
+{"pool_id": "b3078", "pred": [[0, 1, "positive", 0.9341]], "gold_asc": [["positive", 0.9341]]}
+{"pool_id": "b3080", "pred": [[25, 27, "negative", 0.4613], [34, 35, "positive", 0.9077]], "gold_asc": [["negative", 0.4613], ["positive", 0.9077]]}
+{"pool_id": "b3083", "pred": [[0, 1, "negative", 0.6882], [14, 15, "positive", 0.7892]], "gold_asc": [["negative", 0.6882], ["negative", 0.9279], ["positive", 0.7892]]}
+{"pool_id": "b3087", "pred": [[0, 1, "positive", 0.9511]], "gold_asc": []}
+{"pool_id": "b3098", "pred": [[22, 24, "negative", 0.7959]], "gold_asc": [["negative", 0.7959]]}
+{"pool_id": "b3099", "pred": [], "gold_asc": []}
+{"pool_id": "b3110", "pred": [], "gold_asc": []}
+{"pool_id": "b3123", "pred": [[7, 8, "positive", 0.8609]], "gold_asc": [["positive", 0.8609]]}
+{"pool_id": "b3140", "pred": [[1, 2, "positive", 0.9364]], "gold_asc": []}
+{"pool_id": "b3143", "pred": [], "gold_asc": []}
+{"pool_id": "b3146", "pred": [], "gold_asc": []}
+{"pool_id": "b3153", "pred": [[3, 4, "positive", 0.7907]], "gold_asc": [["positive", 0.7907]]}
+{"pool_id": "b3167", "pred": [[3, 4, "negative", 0.8852]], "gold_asc": []}
+{"pool_id": "b3174", "pred": [[6, 7, "negative", 0.8455]], "gold_asc": [["negative", 0.8841]]}
+{"pool_id": "b3179", "pred": [[2, 3, "positive", 0.8239]], "gold_asc": [["positive", 0.8239], ["negative", 0.7612]]}
+{"pool_id": "b3197", "pred": [[4, 5, "negative", 0.6811]], "gold_asc": [["negative", 0.7736]]}
+{"pool_id": "b3198", "pred": [[28, 29, "positive", 0.8555], [32, 33, "positive", 0.8176], [34, 35, "positive", 0.738], [36, 38, "positive", 0.7974], [41, 42, "positive", 0.8776], [49, 50, "positive", 0.6078], [50, 51, "positive", 0.6506], [89, 90, "positive", 0.7608]], "gold_asc": [["positive", 0.7751], ["positive", 0.6506], ["positive", 0.7608]]}
+{"pool_id": "b3204", "pred": [[0, 1, "positive", 0.8281]], "gold_asc": [["positive", 0.9275]]}
+{"pool_id": "b3210", "pred": [[9, 10, "positive", 0.9516]], "gold_asc": [["positive", 0.9332]]}
+{"pool_id": "b3211", "pred": [], "gold_asc": []}
+{"pool_id": "b3215", "pred": [], "gold_asc": [["negative", 0.9019]]}
+{"pool_id": "b3218", "pred": [[0, 1, "negative", 0.7462], [14, 15, "positive", 0.5711]], "gold_asc": [["negative", 0.7462]]}
+{"pool_id": "b3228", "pred": [[5, 6, "positive", 0.9211], [19, 21, "positive", 0.9209], [24, 25, "positive", 0.914], [32, 34, "positive", 0.9096], [34, 35, "positive", 0.9279]], "gold_asc": [["positive", 0.9211], ["negative", 0.6488], ["positive", 0.914], ["positive", 0.9279]]}
+{"pool_id": "b3232", "pred": [[3, 4, "positive", 0.9347], [4, 5, "positive", 0.9231], [5, 6, "positive", 0.8361], [7, 8, "positive", 0.7094], [22, 23, "positive", 0.8361], [23, 24, "positive", 0.9414]], "gold_asc": [["positive", 0.7094], ["positive", 0.9414]]}
+{"pool_id": "b3236", "pred": [[3, 4, "positive", 0.8869]], "gold_asc": []}
+{"pool_id": "b3244", "pred": [[3, 4, "negative", 0.9209]], "gold_asc": [["negative", 0.9209]]}
+{"pool_id": "b3247", "pred": [[6, 8, "negative", 0.9504], [14, 15, "negative", 0.9204]], "gold_asc": [["negative", 0.9504], ["negative", 0.9204]]}
+{"pool_id": "b3249", "pred": [[7, 8, "positive", 0.8644], [19, 20, "positive", 0.9452]], "gold_asc": [["positive", 0.8644], ["positive", 0.9452]]}
+{"pool_id": "b3250", "pred": [[2, 3, "positive", 0.5025], [5, 6, "negative", 0.9009]], "gold_asc": [["negative", 0.9009]]}
+{"pool_id": "b3258", "pred": [[0, 1, "negative", 0.6409], [10, 11, "positive", 0.9285]], "gold_asc": [["negative", 0.6409], ["positive", 0.9285]]}
+{"pool_id": "b3259", "pred": [], "gold_asc": []}
+{"pool_id": "b3261", "pred": [[30, 32, "positive", 0.9169]], "gold_asc": [["positive", 0.8923], ["positive", 0.9169]]}
+{"pool_id": "b3313", "pred": [], "gold_asc": []}
+{"pool_id": "b3343", "pred": [], "gold_asc": []}
+{"pool_id": "b3347", "pred": [[3, 4, "positive", 0.6423], [15, 16, "positive", 0.9292], [18, 19, "positive", 0.9142]], "gold_asc": [["positive", 0.9292], ["positive", 0.9142]]}
+{"pool_id": "b3350", "pred": [[1, 2, "positive", 0.6523], [2, 3, "negative", 0.6364], [8, 9, "positive", 0.8503], [10, 11, "positive", 0.8685], [12, 13, "positive", 0.8465]], "gold_asc": [["positive", 0.8503], ["positive", 0.8685], ["positive", 0.8465]]}
+{"pool_id": "b3353", "pred": [], "gold_asc": [["positive", 0.8802], ["positive", 0.8928]]}
+{"pool_id": "b3362", "pred": [[1, 3, "positive", 0.9246], [4, 7, "positive", 0.921], [9, 10, "positive", 0.9143]], "gold_asc": [["positive", 0.9246], ["positive", 0.921], ["positive", 0.9143]]}
+{"pool_id": "b3371", "pred": [], "gold_asc": [["positive", 0.9375]]}
+{"pool_id": "b3387", "pred": [[0, 1, "positive", 0.8757], [5, 6, "negative", 0.8972], [21, 23, "negative", 0.6368]], "gold_asc": [["positive", 0.8757], ["negative", 0.8972], ["negative", 0.6368]]}
+{"pool_id": "b3397", "pred": [[3, 4, "positive", 0.9154]], "gold_asc": [["positive", 0.9291]]}
+{"pool_id": "b3404", "pred": [], "gold_asc": [["positive", 0.6735]]}
+{"pool_id": "b3410", "pred": [[0, 2, "positive", 0.9093], [11, 12, "positive", 0.9326]], "gold_asc": [["positive", 0.9326]]}
+{"pool_id": "b3412", "pred": [], "gold_asc": [["negative", 0.5213], ["negative", 0.5726]]}
+{"pool_id": "b3421", "pred": [], "gold_asc": []}
+{"pool_id": "b3422", "pred": [[0, 1, "positive", 0.7014], [4, 5, "positive", 0.928]], "gold_asc": [["positive", 0.928]]}
+{"pool_id": "b3423", "pred": [[0, 1, "positive", 0.8936], [4, 5, "negative", 0.9176]], "gold_asc": [["positive", 0.8936], ["negative", 0.9176]]}
+{"pool_id": "b3426", "pred": [[7, 8, "negative", 0.5531]], "gold_asc": []}
+{"pool_id": "b3427", "pred": [[5, 6, "negative", 0.9315]], "gold_asc": []}
+{"pool_id": "b3430", "pred": [], "gold_asc": []}
+{"pool_id": "b3434", "pred": [[1, 2, "positive", 0.9597], [9, 11, "positive", 0.8712]], "gold_asc": [["positive", 0.9597], ["positive", 0.9352], ["positive", 0.8712]]}
+{"pool_id": "b3437", "pred": [], "gold_asc": [["negative", 0.6236]]}
+{"pool_id": "b3438", "pred": [[13, 14, "positive", 0.8728]], "gold_asc": [["positive", 0.825]]}
+{"pool_id": "b3444", "pred": [], "gold_asc": []}
+{"pool_id": "b3447", "pred": [], "gold_asc": []}
+{"pool_id": "b3450", "pred": [], "gold_asc": [["negative", 0.9229]]}
+{"pool_id": "b3463", "pred": [[0, 1, "positive", 0.9228], [3, 5, "negative", 0.8243]], "gold_asc": [["positive", 0.9228], ["negative", 0.8243]]}
+{"pool_id": "b3464", "pred": [[15, 18, "positive", 0.932], [18, 19, "positive", 0.7866], [20, 21, "positive", 0.9171], [22, 23, "positive", 0.8726], [23, 24, "positive", 0.8653], [24, 25, "positive", 0.9063], [31, 32, "positive", 0.8823], [41, 42, "positive", 0.9243]], "gold_asc": [["positive", 0.9299], ["positive", 0.9063], ["positive", 0.8823], ["positive", 0.9243]]}
+{"pool_id": "b3470", "pred": [[1, 2, "negative", 0.5846], [8, 9, "negative", 0.7144]], "gold_asc": [["negative", 0.5653], ["negative", 0.7144]]}
+{"pool_id": "b3474", "pred": [[9, 10, "positive", 0.8362]], "gold_asc": [["positive", 0.8362]]}
+{"pool_id": "b3498", "pred": [], "gold_asc": []}
+{"pool_id": "b3505", "pred": [], "gold_asc": []}
+{"pool_id": "b3515", "pred": [[3, 4, "negative", 0.7467]], "gold_asc": [["negative", 0.7467]]}
+{"pool_id": "b3519", "pred": [[0, 1, "negative", 0.6325]], "gold_asc": [["negative", 0.6325]]}
+{"pool_id": "b3521", "pred": [[3, 4, "neutral", 0.5292]], "gold_asc": [["positive", 0.8783]]}
+{"pool_id": "b3534", "pred": [[7, 8, "negative", 0.9212]], "gold_asc": [["negative", 0.9212]]}
+{"pool_id": "b3537", "pred": [[1, 3, "positive", 0.7821]], "gold_asc": [["positive", 0.7821]]}
+{"pool_id": "b3547", "pred": [[1, 2, "positive", 0.9422], [3, 4, "positive", 0.9419]], "gold_asc": [["positive", 0.9422], ["positive", 0.9419]]}
+{"pool_id": "b3558", "pred": [[0, 1, "negative", 0.8794], [13, 15, "negative", 0.8636]], "gold_asc": [["negative", 0.8794], ["negative", 0.8636]]}
+{"pool_id": "b3586", "pred": [[1, 2, "positive", 0.9356], [12, 13, "positive", 0.9395], [15, 16, "positive", 0.9389]], "gold_asc": [["positive", 0.9356], ["positive", 0.7895], ["positive", 0.9395], ["positive", 0.9389]]}
+{"pool_id": "b3589", "pred": [[4, 7, "positive", 0.7276]], "gold_asc": [["positive", 0.7276], ["negative", 0.4447], ["negative", 0.8354]]}
+{"pool_id": "b3602", "pred": [[18, 20, "positive", 0.7782]], "gold_asc": [["positive", 0.6536]]}
+{"pool_id": "b3604", "pred": [[13, 14, "positive", 0.9267], [15, 16, "positive", 0.9018], [17, 18, "positive", 0.9197]], "gold_asc": [["positive", 0.9189], ["positive", 0.9267], ["positive", 0.9018]]}
+{"pool_id": "b3611", "pred": [[1, 2, "positive", 0.9556], [4, 5, "positive", 0.9359]], "gold_asc": [["positive", 0.9556], ["positive", 0.9359]]}
+{"pool_id": "b3613", "pred": [[4, 5, "positive", 0.9165]], "gold_asc": [["positive", 0.9165]]}
+{"pool_id": "b3615", "pred": [[7, 9, "positive", 0.958], [10, 11, "positive", 0.9515], [12, 14, "positive", 0.9551], [15, 16, "positive", 0.9422]], "gold_asc": [["positive", 0.958], ["positive", 0.9515], ["positive", 0.9551], ["positive", 0.9422]]}
+{"pool_id": "b3616", "pred": [[5, 6, "negative", 0.907]], "gold_asc": []}
+{"pool_id": "b3622", "pred": [[0, 1, "positive", 0.9418], [2, 3, "positive", 0.9443], [7, 8, "positive", 0.9315], [31, 32, "positive", 0.9282]], "gold_asc": [["positive", 0.9418], ["positive", 0.9443], ["positive", 0.9315]]}
+{"pool_id": "b3625", "pred": [[2, 3, "positive", 0.6968]], "gold_asc": [["positive", 0.6968]]}
+{"pool_id": "b3636", "pred": [[1, 2, "positive", 0.9486], [4, 5, "positive", 0.942], [7, 8, "positive", 0.9233], [14, 15, "positive", 0.9393]], "gold_asc": [["positive", 0.9486], ["positive", 0.942], ["positive", 0.9233], ["positive", 0.9285], ["positive", 0.9393]]}
+{"pool_id": "b3652", "pred": [[0, 1, "negative", 0.5475], [5, 7, "negative", 0.6884]], "gold_asc": [["negative", 0.5475], ["negative", 0.6884]]}
+{"pool_id": "b3666", "pred": [], "gold_asc": []}
+{"pool_id": "b3677", "pred": [[1, 2, "positive", 0.9114], [3, 5, "negative", 0.8459]], "gold_asc": [["positive", 0.9114], ["negative", 0.8459]]}
+{"pool_id": "b3679", "pred": [[0, 1, "positive", 0.7462]], "gold_asc": [["positive", 0.7462], ["positive", 0.8014]]}
+{"pool_id": "b3694", "pred": [[0, 1, "positive", 0.8617]], "gold_asc": [["positive", 0.8617], ["neutral", 0.7745]]}
+{"pool_id": "b3703", "pred": [[8, 11, "negative", 0.8212]], "gold_asc": [["negative", 0.8212]]}
+{"pool_id": "b3707", "pred": [[7, 8, "positive", 0.6918], [9, 10, "positive", 0.7092], [19, 20, "positive", 0.91]], "gold_asc": [["positive", 0.8445], ["positive", 0.7092], ["positive", 0.9231]]}
+{"pool_id": "b3720", "pred": [[0, 2, "negative", 0.6933], [5, 7, "negative", 0.6481]], "gold_asc": [["negative", 0.6481]]}
+{"pool_id": "b3722", "pred": [[0, 3, "positive", 0.5301]], "gold_asc": [["positive", 0.5301]]}
+{"pool_id": "b3741", "pred": [[2, 3, "negative", 0.8551], [4, 5, "negative", 0.5352]], "gold_asc": [["negative", 0.6311], ["negative", 0.8551], ["negative", 0.5352], ["negative", 0.6337]]}
+{"pool_id": "b3743", "pred": [[3, 4, "positive", 0.836]], "gold_asc": [["positive", 0.7172], ["positive", 0.836]]}
+{"pool_id": "b3744", "pred": [[0, 1, "positive", 0.8931], [6, 7, "negative", 0.487], [12, 13, "positive", 0.8119], [15, 16, "positive", 0.7234]], "gold_asc": [["positive", 0.8931], ["negative", 0.487], ["positive", 0.8119], ["positive", 0.7234]]}
+{"pool_id": "b3746", "pred": [], "gold_asc": []}
+{"pool_id": "b3753", "pred": [[0, 3, "positive", 0.9046]], "gold_asc": [["positive", 0.9046]]}
+{"pool_id": "b3756", "pred": [[2, 3, "negative", 0.5852], [25, 26, "positive", 0.886], [26, 27, "positive", 0.5345], [27, 28, "positive", 0.9046], [30, 31, "positive", 0.9092]], "gold_asc": [["positive", 0.886], ["positive", 0.9046], ["positive", 0.9092]]}
+{"pool_id": "b3763", "pred": [[6, 7, "positive", 0.9427]], "gold_asc": [["positive", 0.9427]]}
+{"pool_id": "b3772", "pred": [], "gold_asc": []}
+{"pool_id": "b3775", "pred": [[0, 1, "neutral", 0.441], [3, 4, "negative", 0.7877]], "gold_asc": [["negative", 0.8808]]}
+{"pool_id": "b3779", "pred": [[2, 4, "positive", 0.7703], [13, 14, "positive", 0.9485], [16, 17, "positive", 0.9356], [19, 20, "positive", 0.9316], [20, 21, "positive", 0.9208]], "gold_asc": [["positive", 0.7703], ["positive", 0.6653], ["positive", 0.9422], ["positive", 0.9373], ["positive", 0.9386], ["positive", 0.8049]]}
+{"pool_id": "b3781", "pred": [[1, 2, "positive", 0.9381], [6, 7, "positive", 0.9239]], "gold_asc": [["positive", 0.9222], ["positive", 0.9239]]}
+{"pool_id": "b3782", "pred": [[3, 5, "negative", 0.6684]], "gold_asc": [["negative", 0.6684]]}
+{"pool_id": "b3791", "pred": [[12, 13, "positive", 0.9187]], "gold_asc": [["positive", 0.9187]]}
+{"pool_id": "b3800", "pred": [[44, 45, "positive", 0.9013]], "gold_asc": [["positive", 0.911], ["positive", 0.7991], ["positive", 0.8709]]}
+{"pool_id": "b3813", "pred": [[0, 1, "positive", 0.8697], [3, 4, "negative", 0.8836], [10, 11, "neutral", 0.3931]], "gold_asc": [["positive", 0.8697], ["negative", 0.8836], ["neutral", 0.3931]]}
+{"pool_id": "b3814", "pred": [], "gold_asc": []}
+{"pool_id": "b3816", "pred": [], "gold_asc": []}
+{"pool_id": "b3822", "pred": [], "gold_asc": []}
+{"pool_id": "b3830", "pred": [[1, 2, "positive", 0.9534], [6, 7, "positive", 0.9542]], "gold_asc": [["positive", 0.9534], ["positive", 0.9542]]}
+{"pool_id": "b3831", "pred": [[3, 4, "negative", 0.7242], [7, 8, "neutral", 0.5889], [10, 11, "positive", 0.5505]], "gold_asc": [["negative", 0.8169], ["negative", 0.6902], ["positive", 0.5505], ["negative", 0.8092]]}
+{"pool_id": "b3844", "pred": [[0, 1, "positive", 0.8109], [5, 6, "negative", 0.7739], [8, 9, "negative", 0.925]], "gold_asc": [["negative", 0.7739], ["negative", 0.925]]}
+{"pool_id": "b3848", "pred": [[14, 15, "positive", 0.4338]], "gold_asc": [["positive", 0.4338]]}
+{"pool_id": "b3854", "pred": [[0, 1, "negative", 0.8818]], "gold_asc": [["negative", 0.9494]]}
+{"pool_id": "b3855", "pred": [[0, 1, "positive", 0.9317], [1, 2, "positive", 0.941]], "gold_asc": [["positive", 0.9317], ["positive", 0.941]]}
+{"pool_id": "b3868", "pred": [[4, 5, "negative", 0.9281]], "gold_asc": [["negative", 0.9281]]}
+{"pool_id": "b3876", "pred": [[4, 5, "positive", 0.9282], [11, 13, "positive", 0.9351], [16, 17, "positive", 0.9229], [18, 19, "positive", 0.9276]], "gold_asc": [["positive", 0.9282], ["positive", 0.9351], ["positive", 0.8997], ["positive", 0.9276]]}
+{"pool_id": "b3882", "pred": [], "gold_asc": []}
+{"pool_id": "b3893", "pred": [[0, 1, "positive", 0.9165]], "gold_asc": [["positive", 0.9165], ["positive", 0.9141], ["positive", 0.7938]]}
+{"pool_id": "b3901", "pred": [[3, 7, "positive", 0.9116]], "gold_asc": [["positive", 0.9116]]}
+{"pool_id": "b3904", "pred": [[0, 1, "positive", 0.884]], "gold_asc": [["positive", 0.884]]}
+{"pool_id": "b3913", "pred": [[0, 1, "positive", 0.9112]], "gold_asc": [["positive", 0.9112]]}
+{"pool_id": "b3924", "pred": [], "gold_asc": []}
+{"pool_id": "b3926", "pred": [], "gold_asc": []}
+{"pool_id": "b3927", "pred": [[0, 1, "positive", 0.8202], [11, 12, "positive", 0.7099]], "gold_asc": [["positive", 0.8918]]}
+{"pool_id": "b3940", "pred": [], "gold_asc": []}
+{"pool_id": "b3948", "pred": [[22, 23, "positive", 0.5442], [23, 24, "positive", 0.844], [32, 33, "positive", 0.6537], [33, 34, "positive", 0.8838]], "gold_asc": [["positive", 0.8089], ["positive", 0.8838]]}
+{"pool_id": "b3957", "pred": [], "gold_asc": []}
+{"pool_id": "b3963", "pred": [[2, 3, "positive", 0.9504], [6, 7, "positive", 0.946]], "gold_asc": [["positive", 0.9504], ["positive", 0.946]]}
+{"pool_id": "b3983", "pred": [[2, 3, "positive", 0.9089]], "gold_asc": [["positive", 0.9089]]}
+{"pool_id": "b3985", "pred": [], "gold_asc": []}
+{"pool_id": "b4006", "pred": [[9, 12, "positive", 0.874]], "gold_asc": [["positive", 0.9178], ["positive", 0.874]]}
+{"pool_id": "b4012", "pred": [[4, 5, "positive", 0.9351], [6, 7, "positive", 0.9292]], "gold_asc": [["positive", 0.8532], ["positive", 0.9351], ["positive", 0.9292]]}
+{"pool_id": "b4018", "pred": [[7, 9, "positive", 0.9388], [9, 10, "positive", 0.9357]], "gold_asc": [["positive", 0.9357]]}
+{"pool_id": "b4020", "pred": [[0, 1, "positive", 0.9178], [4, 5, "positive", 0.9575], [6, 7, "positive", 0.9471]], "gold_asc": [["positive", 0.9575], ["positive", 0.9471]]}
+{"pool_id": "b4024", "pred": [[10, 11, "negative", 0.9341]], "gold_asc": [["negative", 0.9341]]}
+{"pool_id": "b4026", "pred": [], "gold_asc": []}
+{"pool_id": "b4035", "pred": [[3, 4, "negative", 0.9436]], "gold_asc": []}
+{"pool_id": "b4045", "pred": [], "gold_asc": [["positive", 0.9259]]}
+{"pool_id": "b4071", "pred": [[3, 4, "positive", 0.9385]], "gold_asc": [["positive", 0.9385]]}
+{"pool_id": "b4072", "pred": [], "gold_asc": [["positive", 0.8779]]}
+{"pool_id": "b4088", "pred": [[0, 1, "negative", 0.702]], "gold_asc": [["negative", 0.702]]}
+{"pool_id": "b4102", "pred": [], "gold_asc": []}
+{"pool_id": "b4103", "pred": [[14, 15, "positive", 0.9453]], "gold_asc": [["positive", 0.9453]]}
+{"pool_id": "b4110", "pred": [[9, 11, "negative", 0.9498]], "gold_asc": [["negative", 0.9379], ["negative", 0.9498]]}
+{"pool_id": "b4123", "pred": [[0, 1, "positive", 0.8718], [5, 6, "negative", 0.9601]], "gold_asc": [["positive", 0.8718], ["negative", 0.9601]]}
+{"pool_id": "b4129", "pred": [[1, 2, "positive", 0.9506], [4, 7, "positive", 0.4151]], "gold_asc": [["positive", 0.9506], ["positive", 0.4151]]}
+{"pool_id": "b4133", "pred": [[4, 5, "negative", 0.8903]], "gold_asc": [["positive", 0.6253]]}
+{"pool_id": "b4147", "pred": [[4, 5, "negative", 0.9012]], "gold_asc": []}
+{"pool_id": "b4150", "pred": [[2, 4, "negative", 0.8215]], "gold_asc": [["negative", 0.8215]]}
+{"pool_id": "b4151", "pred": [], "gold_asc": []}
+{"pool_id": "b4158", "pred": [[7, 8, "positive", 0.894]], "gold_asc": [["negative", 0.8622], ["positive", 0.894]]}
+{"pool_id": "b4164", "pred": [[3, 5, "positive", 0.9244]], "gold_asc": [["positive", 0.927]]}
+{"pool_id": "b4178", "pred": [[0, 1, "positive", 0.8637]], "gold_asc": [["positive", 0.8637]]}
+{"pool_id": "b4199", "pred": [[0, 1, "negative", 0.4003]], "gold_asc": [["negative", 0.4003]]}
+{"pool_id": "b4201", "pred": [[2, 3, "negative", 0.9329]], "gold_asc": []}
+{"pool_id": "b4203", "pred": [[2, 4, "positive", 0.9448]], "gold_asc": [["positive", 0.9448]]}
+{"pool_id": "b4207", "pred": [[0, 2, "positive", 0.8946], [54, 55, "positive", 0.9196]], "gold_asc": [["positive", 0.8946], ["positive", 0.841], ["positive", 0.8801], ["positive", 0.8996], ["positive", 0.9196]]}
+{"pool_id": "b4210", "pred": [], "gold_asc": []}
+{"pool_id": "b4219", "pred": [[0, 1, "negative", 0.7281]], "gold_asc": []}
+{"pool_id": "b4221", "pred": [[2, 4, "positive", 0.9022], [5, 7, "negative", 0.8707], [17, 18, "negative", 0.7928], [23, 24, "positive", 0.7023], [25, 26, "positive", 0.6422]], "gold_asc": [["positive", 0.9022], ["negative", 0.8707], ["negative", 0.847], ["positive", 0.7023]]}
+{"pool_id": "b4223", "pred": [], "gold_asc": []}
+{"pool_id": "b4233", "pred": [[5, 6, "positive", 0.4146], [10, 12, "negative", 0.6207]], "gold_asc": [["positive", 0.4054], ["negative", 0.6207]]}
+{"pool_id": "b4271", "pred": [[7, 8, "negative", 0.8441]], "gold_asc": []}
+{"pool_id": "b4285", "pred": [[4, 5, "negative", 0.7409]], "gold_asc": [["negative", 0.7409]]}
+{"pool_id": "b4297", "pred": [[0, 1, "positive", 0.8422], [5, 6, "positive", 0.9118], [19, 20, "negative", 0.843], [21, 22, "negative", 0.3721]], "gold_asc": [["positive", 0.8422], ["positive", 0.8641], ["positive", 0.9118], ["negative", 0.843], ["negative", 0.3721]]}
+{"pool_id": "b4308", "pred": [[8, 9, "positive", 0.8355], [13, 14, "positive", 0.8404], [17, 19, "positive", 0.8607]], "gold_asc": [["positive", 0.8607]]}
+{"pool_id": "b4309", "pred": [[4, 6, "negative", 0.9225]], "gold_asc": [["negative", 0.9087]]}
+{"pool_id": "b4312", "pred": [], "gold_asc": [["negative", 0.7306]]}
+{"pool_id": "b4314", "pred": [[8, 9, "neutral", 0.5415], [11, 12, "neutral", 0.4944]], "gold_asc": [["negative", 0.509]]}
+{"pool_id": "b4329", "pred": [[1, 2, "negative", 0.8929], [2, 3, "negative", 0.8793], [5, 6, "negative", 0.8188]], "gold_asc": [["negative", 0.8929]]}
+{"pool_id": "b4334", "pred": [[4, 5, "negative", 0.8257], [17, 18, "positive", 0.9224]], "gold_asc": [["positive", 0.4949], ["positive", 0.9224], ["positive", 0.793]]}
+{"pool_id": "b4349", "pred": [[3, 4, "positive", 0.9168], [7, 8, "negative", 0.9454]], "gold_asc": [["positive", 0.9168], ["negative", 0.9454]]}
+{"pool_id": "b4358", "pred": [[5, 6, "positive", 0.9439]], "gold_asc": [["positive", 0.9368], ["positive", 0.9439]]}
+{"pool_id": "b4359", "pred": [[0, 1, "negative", 0.8459], [6, 7, "positive", 0.9283]], "gold_asc": [["negative", 0.8459], ["positive", 0.9283]]}
+{"pool_id": "b4373", "pred": [], "gold_asc": []}
+{"pool_id": "b4388", "pred": [[6, 11, "negative", 0.89]], "gold_asc": [["positive", 0.6311], ["negative", 0.8333]]}
+{"pool_id": "b4398", "pred": [[0, 1, "positive", 0.9434]], "gold_asc": [["positive", 0.9434], ["positive", 0.9385]]}
+{"pool_id": "b4415", "pred": [[0, 1, "positive", 0.8295]], "gold_asc": [["positive", 0.8295]]}
+{"pool_id": "b4423", "pred": [], "gold_asc": [["negative", 0.8449]]}
+{"pool_id": "b4424", "pred": [[3, 4, "neutral", 0.8374], [7, 8, "negative", 0.8321]], "gold_asc": [["neutral", 0.8374], ["negative", 0.8321]]}
+{"pool_id": "b4425", "pred": [[1, 2, "positive", 0.8469], [5, 6, "negative", 0.7546]], "gold_asc": [["positive", 0.8469]]}
+{"pool_id": "b4439", "pred": [], "gold_asc": [["neutral", 0.4871], ["neutral", 0.505]]}
+{"pool_id": "b4443", "pred": [[17, 18, "positive", 0.9361]], "gold_asc": [["positive", 0.9086], ["positive", 0.9361]]}
+{"pool_id": "b4451", "pred": [[19, 20, "positive", 0.7932]], "gold_asc": []}
+{"pool_id": "b4458", "pred": [], "gold_asc": []}
+{"pool_id": "b4476", "pred": [[8, 10, "positive", 0.8509]], "gold_asc": [["negative", 0.4131], ["positive", 0.8509]]}
+{"pool_id": "b4499", "pred": [[0, 1, "negative", 0.7385], [11, 13, "negative", 0.9199]], "gold_asc": [["negative", 0.909], ["negative", 0.9199]]}
+{"pool_id": "b4509", "pred": [[3, 4, "negative", 0.9453]], "gold_asc": [["negative", 0.9453]]}
+{"pool_id": "b4511", "pred": [[8, 10, "negative", 0.9152], [18, 19, "negative", 0.945]], "gold_asc": []}
+{"pool_id": "b4516", "pred": [], "gold_asc": [["positive", 0.6655]]}
+{"pool_id": "b4534", "pred": [[0, 1, "negative", 0.9548]], "gold_asc": [["negative", 0.9548]]}
+{"pool_id": "b4535", "pred": [], "gold_asc": []}
+{"pool_id": "b4541", "pred": [[0, 1, "negative", 0.7826], [7, 8, "positive", 0.8849], [10, 11, "positive", 0.8895], [12, 13, "positive", 0.8681]], "gold_asc": [["negative", 0.7826], ["positive", 0.8849], ["positive", 0.8895], ["positive", 0.8681], ["positive", 0.8469]]}
+{"pool_id": "b4544", "pred": [[6, 7, "positive", 0.9171], [14, 15, "positive", 0.9186]], "gold_asc": [["positive", 0.9163], ["positive", 0.9149]]}
+{"pool_id": "b4551", "pred": [[9, 11, "positive", 0.819], [13, 15, "positive", 0.7435], [25, 26, "negative", 0.3997]], "gold_asc": [["positive", 0.7727], ["positive", 0.7435], ["negative", 0.3997]]}
+{"pool_id": "b4557", "pred": [], "gold_asc": [["negative", 0.6505]]}
+{"pool_id": "b4574", "pred": [[22, 23, "negative", 0.8754], [27, 28, "negative", 0.8666]], "gold_asc": [["negative", 0.5949], ["negative", 0.8666]]}
+{"pool_id": "b4580", "pred": [[4, 5, "negative", 0.7875]], "gold_asc": [["negative", 0.7875]]}
+{"pool_id": "b4582", "pred": [[3, 4, "positive", 0.9081], [8, 9, "positive", 0.4363], [10, 11, "positive", 0.8842]], "gold_asc": [["positive", 0.9081], ["positive", 0.4363], ["positive", 0.8842]]}
+{"pool_id": "b4590", "pred": [[4, 5, "positive", 0.5527], [7, 8, "neutral", 0.7258]], "gold_asc": []}
+{"pool_id": "b4598", "pred": [], "gold_asc": []}
+{"pool_id": "b4599", "pred": [[7, 8, "positive", 0.9399]], "gold_asc": [["positive", 0.9399]]}
+{"pool_id": "b4603", "pred": [[0, 1, "positive", 0.9338]], "gold_asc": [["positive", 0.9338]]}
+{"pool_id": "b4610", "pred": [[0, 1, "positive", 0.881], [4, 5, "positive", 0.9148]], "gold_asc": [["positive", 0.881], ["positive", 0.9148]]}
+{"pool_id": "b4629", "pred": [[0, 1, "negative", 0.6074], [3, 4, "positive", 0.9021]], "gold_asc": [["negative", 0.6074], ["positive", 0.9021]]}
+{"pool_id": "b4649", "pred": [[5, 6, "neutral", 0.8285]], "gold_asc": [["neutral", 0.8061]]}
+{"pool_id": "b4653", "pred": [[12, 13, "negative", 0.8579], [17, 18, "negative", 0.9213]], "gold_asc": [["negative", 0.8579], ["negative", 0.9213]]}
+{"pool_id": "b4654", "pred": [[13, 14, "negative", 0.496], [18, 19, "neutral", 0.6827]], "gold_asc": [["negative", 0.496], ["neutral", 0.6827]]}
+{"pool_id": "b4664", "pred": [[3, 6, "positive", 0.6454], [10, 11, "positive", 0.686]], "gold_asc": [["positive", 0.6454]]}
+{"pool_id": "b4669", "pred": [], "gold_asc": []}
+{"pool_id": "b4674", "pred": [[4, 5, "positive", 0.9196], [9, 10, "positive", 0.9392], [17, 18, "positive", 0.9508], [19, 20, "positive", 0.9426]], "gold_asc": [["positive", 0.9392], ["positive", 0.9508]]}
+{"pool_id": "b4684", "pred": [[3, 4, "positive", 0.7885]], "gold_asc": [["positive", 0.7885]]}
+{"pool_id": "b4697", "pred": [[5, 7, "positive", 0.9372], [11, 12, "positive", 0.9452]], "gold_asc": [["positive", 0.9372]]}
+{"pool_id": "b4700", "pred": [], "gold_asc": []}
+{"pool_id": "b4707", "pred": [[16, 17, "positive", 0.8679], [25, 26, "positive", 0.9266], [27, 28, "positive", 0.9035]], "gold_asc": [["neutral", 0.4814], ["positive", 0.8679], ["positive", 0.9266]]}
+{"pool_id": "b4711", "pred": [], "gold_asc": [["positive", 0.8525]]}
+{"pool_id": "b4718", "pred": [[1, 2, "negative", 0.8676], [3, 4, "negative", 0.8128], [11, 13, "negative", 0.8834]], "gold_asc": [["negative", 0.8676], ["negative", 0.8128]]}
+{"pool_id": "b4728", "pred": [[5, 6, "positive", 0.7984], [9, 10, "positive", 0.8614], [16, 17, "positive", 0.9422], [19, 20, "positive", 0.9425], [24, 25, "positive", 0.9349]], "gold_asc": [["positive", 0.9422], ["positive", 0.9425]]}
+{"pool_id": "b4743", "pred": [[5, 6, "positive", 0.9033], [11, 12, "positive", 0.903], [12, 13, "positive", 0.8461], [13, 14, "positive", 0.9357]], "gold_asc": [["positive", 0.9033], ["positive", 0.9357]]}
+{"pool_id": "b4752", "pred": [], "gold_asc": []}
+{"pool_id": "b4763", "pred": [[0, 1, "positive", 0.8341]], "gold_asc": [["positive", 0.8341]]}
+{"pool_id": "b4780", "pred": [], "gold_asc": [["positive", 0.8527]]}
+{"pool_id": "b4807", "pred": [[0, 1, "positive", 0.9424], [1, 2, "positive", 0.9318]], "gold_asc": [["positive", 0.9424], ["positive", 0.9318]]}
+{"pool_id": "b4809", "pred": [[0, 1, "positive", 0.9303], [16, 17, "positive", 0.94], [22, 23, "positive", 0.9373]], "gold_asc": [["positive", 0.9303], ["positive", 0.9319], ["positive", 0.9336], ["positive", 0.9373]]}
+{"pool_id": "b4813", "pred": [[1, 2, "positive", 0.9415], [6, 7, "positive", 0.8657]], "gold_asc": [["positive", 0.9345]]}
+{"pool_id": "b4814", "pred": [[2, 3, "negative", 0.8951]], "gold_asc": [["positive", 0.8942], ["negative", 0.8951], ["negative", 0.8925]]}
+{"pool_id": "b4815", "pred": [], "gold_asc": []}
+{"pool_id": "b4823", "pred": [[2, 3, "positive", 0.9495]], "gold_asc": []}
+{"pool_id": "b4825", "pred": [], "gold_asc": [["neutral", 0.4064]]}
+{"pool_id": "b4826", "pred": [[1, 2, "positive", 0.9225], [4, 5, "negative", 0.8887]], "gold_asc": [["positive", 0.9225], ["negative", 0.8887]]}
+{"pool_id": "b4828", "pred": [], "gold_asc": [["positive", 0.9568]]}
+{"pool_id": "b4829", "pred": [], "gold_asc": []}
+{"pool_id": "b4831", "pred": [], "gold_asc": []}
+{"pool_id": "b4835", "pred": [[3, 4, "positive", 0.3966]], "gold_asc": [["positive", 0.3966]]}
+{"pool_id": "b4836", "pred": [], "gold_asc": []}
+{"pool_id": "b4838", "pred": [[1, 2, "negative", 0.8356]], "gold_asc": [["negative", 0.8356]]}
+{"pool_id": "b4839", "pred": [[0, 1, "positive", 0.8999], [3, 4, "positive", 0.9016], [6, 7, "positive", 0.885], [14, 15, "positive", 0.8831], [18, 19, "positive", 0.7922]], "gold_asc": [["positive", 0.8999], ["positive", 0.9016], ["positive", 0.885], ["positive", 0.6435], ["positive", 0.8831], ["negative", 0.7121]]}
+{"pool_id": "b4844", "pred": [[6, 7, "neutral", 0.4613]], "gold_asc": [["negative", 0.5518]]}
+{"pool_id": "b4848", "pred": [[0, 4, "positive", 0.8632], [7, 8, "negative", 0.928]], "gold_asc": [["positive", 0.8895], ["negative", 0.928]]}
+{"pool_id": "b4860", "pred": [[0, 1, "positive", 0.9392]], "gold_asc": [["positive", 0.9392]]}
+{"pool_id": "b4864", "pred": [[7, 8, "negative", 0.809]], "gold_asc": [["negative", 0.809]]}
+{"pool_id": "b4865", "pred": [[1, 2, "positive", 0.9242], [3, 4, "positive", 0.9216]], "gold_asc": [["positive", 0.9242], ["positive", 0.9216]]}
+{"pool_id": "b4878", "pred": [[3, 4, "negative", 0.8755], [11, 12, "negative", 0.8175], [14, 15, "negative", 0.9005], [17, 18, "negative", 0.9077], [28, 30, "negative", 0.6722]], "gold_asc": [["negative", 0.8755], ["negative", 0.9005], ["negative", 0.9077], ["negative", 0.6722]]}
+{"pool_id": "b4881", "pred": [[20, 21, "positive", 0.9328]], "gold_asc": [["positive", 0.9328]]}
+{"pool_id": "b4883", "pred": [[6, 7, "positive", 0.7701]], "gold_asc": [["positive", 0.7701]]}
+{"pool_id": "b4897", "pred": [[5, 6, "negative", 0.7727]], "gold_asc": [["negative", 0.7727]]}
+{"pool_id": "b4899", "pred": [[11, 13, "positive", 0.8503], [45, 46, "positive", 0.7378], [46, 47, "positive", 0.7378], [47, 51, "positive", 0.8437], [57, 58, "positive", 0.9188]], "gold_asc": [["positive", 0.8603], ["positive", 0.8353], ["positive", 0.6988], ["positive", 0.9188]]}
+{"pool_id": "b4906", "pred": [[0, 1, "negative", 0.9108]], "gold_asc": [["negative", 0.9108]]}
+{"pool_id": "b4918", "pred": [[4, 5, "positive", 0.9493], [10, 11, "positive", 0.9528], [15, 16, "positive", 0.9501], [18, 19, "positive", 0.9056], [22, 23, "positive", 0.9562], [23, 24, "positive", 0.9056], [29, 31, "positive", 0.9484]], "gold_asc": [["positive", 0.9493], ["positive", 0.9528], ["positive", 0.9501], ["positive", 0.927]]}
+{"pool_id": "b4920", "pred": [[0, 1, "positive", 0.9245], [2, 3, "positive", 0.9296]], "gold_asc": [["positive", 0.9245], ["positive", 0.9296]]}
+{"pool_id": "b4928", "pred": [], "gold_asc": [["negative", 0.8615]]}
+{"pool_id": "b4931", "pred": [[1, 2, "positive", 0.9338], [3, 4, "negative", 0.7294]], "gold_asc": [["positive", 0.9338], ["negative", 0.7294]]}
+{"pool_id": "b4939", "pred": [[4, 5, "positive", 0.661]], "gold_asc": [["positive", 0.661]]}
+{"pool_id": "b4942", "pred": [], "gold_asc": []}
+{"pool_id": "b4947", "pred": [[0, 1, "negative", 0.7557], [6, 8, "negative", 0.8606], [14, 15, "positive", 0.7518]], "gold_asc": [["negative", 0.8606], ["positive", 0.7518]]}
+{"pool_id": "b4948", "pred": [[26, 27, "positive", 0.7836]], "gold_asc": [["positive", 0.6888]]}
+{"pool_id": "b4951", "pred": [], "gold_asc": []}
+{"pool_id": "b4958", "pred": [[0, 2, "positive", 0.894], [11, 12, "positive", 0.9374], [21, 22, "positive", 0.9346], [23, 24, "positive", 0.9552], [25, 29, "positive", 0.9433]], "gold_asc": [["positive", 0.9374], ["positive", 0.9346], ["positive", 0.9552], ["positive", 0.9433]]}
+{"pool_id": "b4959", "pred": [[8, 10, "negative", 0.7472]], "gold_asc": [["negative", 0.7472]]}
+{"pool_id": "b4962", "pred": [[29, 30, "positive", 0.6686]], "gold_asc": [["positive", 0.6686]]}
+{"pool_id": "b4977", "pred": [], "gold_asc": []}
+{"pool_id": "b4980", "pred": [], "gold_asc": []}

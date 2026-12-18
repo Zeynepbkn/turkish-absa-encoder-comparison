@@ -1,0 +1,19 @@
+# Ortam
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Veri: ham veri Hugging Face'ten indirilir, processed/ yeniden üretilir (python -m absa.data)
+data/raw/
+data/processed/
+# İnsan etiketlemesinin çalışma dosyaları; donmuş sonuç labels.jsonl depodadır
+data/human/annotations.json
+data/human/practice_annotations.json
+data/human/*.tmp
+
+# Eğitilmiş modeller (27 GB) ve ilerleme logları; run.json kayıtları depodadır.
+# BERTurk modelleri Hugging Face Hub'dadır.
+runs/**/model/
+runs/_logs/
+runs/_overfit/

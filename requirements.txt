@@ -1,0 +1,13 @@
+# Python 3.12. PyTorch CUDA sürümü: https://pytorch.org/get-started/locally/
+torch==2.11.0
+transformers==5.9.0
+accelerate==1.13.0
+tokenizers==0.22.2
+numpy==2.4.3
+pandas==3.0.2
+huggingface_hub==1.14.0
+scikit-learn==1.8.0
+PyYAML==6.0.3
+streamlit==1.58.0
+matplotlib==3.10.9
+pytest==9.2.0

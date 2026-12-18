@@ -1,0 +1,84 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu130",
+  "sentences": 200,
+  "warmup": 20,
+  "systems": {
+    "berturk": {
+      "p50_ms": 15.913549985270947,
+      "p95_ms": 21.485690033296123,
+      "mean_ms": 15.388512499630451,
+      "inference_peak_vram_gib": 0.853330135345459,
+      "parameters_m": {
+        "ate": 110.029059,
+        "asc": 110.619651
+      },
+      "training": {
+        "ate": {
+          "minutes": 3.783333333333333,
+          "peak_vram_gib": 2.48,
+          "epochs": 6.0
+        },
+        "asc": {
+          "minutes": 4.816666666666666,
+          "peak_vram_gib": 2.52,
+          "epochs": 6.666666666666667
+        }
+      }
+    },
+    "xlmr": {
+      "p50_ms": 16.15099998889491,
+      "p95_ms": 21.67215999797918,
+      "mean_ms": 14.93861200142419,
+      "inference_peak_vram_gib": 2.0965452194213867,
+      "parameters_m": {
+        "ate": 277.455363,
+        "asc": 278.045955
+      },
+      "training": {
+        "ate": {
+          "minutes": 6.366666666666666,
+          "peak_vram_gib": 4.49,
+          "epochs": 7.0
+        },
+        "asc": {
+          "minutes": 8.233333333333333,
+          "peak_vram_gib": 4.48,
+          "epochs": 8.0
+        }
+      }
+    },
+    "mmbert": {
+      "p50_ms": 31.74799997941591,
+      "p95_ms": 40.4137350153178,
+      "mean_ms": 29.775250997918192,
+      "inference_peak_vram_gib": 2.360994338989258,
+      "parameters_m": {
+        "ate": 307.532547,
+        "asc": 307.532547
+      },
+      "training": {
+        "ate": {
+          "minutes": 7.544444444444445,
+          "peak_vram_gib": 5.57,
+          "epochs": 6.0
+        },
+        "asc": {
+          "minutes": 9.88888888888889,
+          "peak_vram_gib": 5.59,
+          "epochs": 7.0
+        }
+      }
+    },
+    "ytu": {
+      "p50_ms": 30.111000000033528,
+      "p95_ms": 38.19425503897944,
+      "mean_ms": 28.143539000302553,
+      "inference_peak_vram_gib": 1.1769123077392578,
+      "parameters_m": {
+        "ate": 149.330691,
+        "asc": 149.330691
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+# Deney ayarlarının tek kaynağı. Ayrıntılar: ABSA_Nihai_Plan.md
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  repo: ytu-ce-cosmos/absa-tr          # Hugging Face veri seti; yoksa data.py indirir
+  revision: 530528cc10b8c73161516254aa1ccf44f8981691
+  files:
+    train: train.jsonl
+    dev: dev.jsonl
+    test: test.jsonl
+  sha256:
+    train: cd1ba43d4a2afb6a6382eb00d5dc7ba792beec3e79a3cee6324f460fa710a360
+    dev: 017a055d2d6e32f0157d638a4db362c15ebf112dbcb2f2c9b9696b8803e7ad9f
+    test: df9978ea4865c507a88b81eec53fdd0eb5177f7c9bdc12c10a6a27b85ea52627
+
+models:
+  berturk:
+    trainable: true
+    ate: {repo: dbmdz/bert-base-turkish-cased, revision: b6e1de16c983e0f2c70664591ea3f22810072608}
+    asc: {repo: dbmdz/bert-base-turkish-cased, revision: b6e1de16c983e0f2c70664591ea3f22810072608}
+  xlmr:
+    trainable: true
+    ate: {repo: FacebookAI/xlm-roberta-base, revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089}
+    asc: {repo: FacebookAI/xlm-roberta-base, revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089}
+  mmbert:
+    trainable: true
+    ate: {repo: jhu-clsp/mmBERT-base, revision: c5955035435e2bf121cde7f3c8863ef52ff35d82}
+    asc: {repo: jhu-clsp/mmBERT-base, revision: c5955035435e2bf121cde7f3c8863ef52ff35d82}
+  ytu:                      # dış referans: hazır ağırlık, eğitilmez
+    trainable: false
+    ate: {repo: ytu-ce-cosmos/modernbert-tr-absa-extraction, revision: 91e25ef961d51991a7c92ed95c794d7afac24523}
+    asc: {repo: ytu-ce-cosmos/modernbert-tr-absa-polarity, revision: d7ff005a43b3f2213653c32e1e7c805b231d7b9a}
+
+training:
+  max_length: 256
+  batch_size: 16
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_epochs: 10
+  early_stopping_patience: 2
+  learning_rates: [1.0e-5, 2.0e-5, 4.0e-5]
+  default_learning_rate: 2.0e-5
+  seeds: [42, 123, 2026]
+
+evaluation:
+  bootstrap_samples: 10000
+  bootstrap_seed: 42
+  human_subset_seed: 42
+  # Hazırlıkta görülen test cümleleri: yalnız 100'lük seçime girmez, ana testte kalır.
+  human_excluded_ids: [b0000, b0001, b0003, b0004, b0007, b0013, b0041, b0044, b0057, b2527, b4454]
+  human_size: 40          # seçilen 100 yorumun karışık sırasındaki ilk 40'ı etiketlenir
+  human_quotas: {single: 30, multi_same: 30, multi_mixed: 40}
