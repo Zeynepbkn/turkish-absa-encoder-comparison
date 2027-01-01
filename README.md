@@ -28,6 +28,8 @@ The task is a two-stage pipeline:
 
 The BERTurk pipeline is on the Hub: **[zeynepbkn01/berturk-absa-tr](https://huggingface.co/zeynepbkn01/berturk-absa-tr)**.
 
+🎬 **Demo video:** [Turkish Aspect-Based Sentiment Analysis: Comparing 4 Encoders](https://youtu.be/obDXXJAWJec)
+
 ![Test results of the four encoders and the YTÜ reference](results/figures/main_scores.png)
 
 ## Dataset
